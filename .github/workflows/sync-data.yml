@@ -7,10 +7,6 @@ on:
   schedule:
     - cron: "20 0 * * *"
   workflow_dispatch:
-  push:
-    paths:
-      - "scripts/**"
-      - ".github/workflows/sync-data.yml"
 
 permissions:
   contents: write
