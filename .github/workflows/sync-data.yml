@@ -1,0 +1,95 @@
+name: sync-data
+
+# 生活工具箱数据每日同步：抓油价/金属 → 更新 update-manifest.json 的 data 段
+# → 提交回仓库 → 刷新 jsDelivr 缓存 → 回读校验。
+# 每天北京时间 08:20 自动跑（cron 为 UTC 00:20）；也可在 Actions 页手动触发。
+on:
+  schedule:
+    - cron: "20 0 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/sync-data.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 拉取仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 抓取并更新数据
+        id: sync
+        run: |
+          set +e
+          python3 scripts/sync_data.py
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "脚本退出码: $code（0=全部成功，2=部分成功，1=全部失败）"
+          exit 0
+
+      - name: 有变更则提交回仓库
+        if: always()
+        run: |
+          if git diff --quiet -- update-manifest.json; then
+            echo "update-manifest.json 无变更，不提交"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add update-manifest.json
+            git commit -m "脚本：每日数据同步 $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi
+
+      - name: 刷新 jsDelivr 缓存并回读校验
+        if: always()
+        run: |
+          curl -s "https://purge.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/update-manifest.json" || true
+          echo
+          python3 - <<'PY'
+          import json, sys, time, urllib.request
+
+          local = json.load(open("update-manifest.json", encoding="utf-8"))
+          want_vc = local["versionCode"]
+          want_sh = local["data"]["oil"]["zones"]["上海"]
+          want_at = local["data"]["dataUpdatedAt"]
+          url = "https://testingcf.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/update-manifest.json"
+          last = None
+          for i in range(8):
+              try:
+                  req = urllib.request.Request(f"{url}?t={int(time.time()*1000)}", headers={"User-Agent": "Mozilla/5.0"})
+                  with urllib.request.urlopen(req, timeout=20) as r:
+                      remote = json.load(r)
+                  last = remote
+                  if remote.get("versionCode") == want_vc and remote["data"]["oil"]["zones"]["上海"] == want_sh:
+                      print(f"校验通过: versionCode={want_vc}, 上海={want_sh}, CDN dataUpdatedAt={remote['data']['dataUpdatedAt']}")
+                      if remote["data"]["dataUpdatedAt"] != want_at:
+                          print(f"::warning::CDN 数据时间仍为旧值（本地 {want_at}），缓存可能还在传播")
+                      sys.exit(0)
+                  print(f"第 {i+1} 次回读未对齐: CDN versionCode={remote.get('versionCode')}, 上海={remote['data']['oil']['zones'].get('上海')}")
+              except Exception as e:
+                  print(f"第 {i+1} 次回读失败: {e}")
+              time.sleep(10)
+          print("::error::jsDelivr 回读校验未通过（versionCode 或上海价与仓库不一致）")
+          sys.exit(1)
+          PY
+
+      - name: 脚本未完全成功则标记运行失败
+        if: always() && steps.sync.outputs.code != '0'
+        run: |
+          echo "::error::数据同步脚本退出码 ${{ steps.sync.outputs.code }}：油价被校验拒绝或抓取失败，旧数据已保留，请看上方日志"
+          exit 1
