@@ -1,0 +1,51 @@
+name: 纯脚本每日早报（试跑对照）
+
+on:
+  schedule:
+    # 北京时间 05:10 = UTC 21:10（前一日）
+    - cron: "10 21 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/zaobao_script.py"
+      - ".github/workflows/zaobao-script.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zaobao-script
+  cancel-in-progress: false
+
+jobs:
+  zaobao:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 生成脚本版早报
+        run: |
+          python3 scripts/zaobao_script.py --out zaobao-script.json --seen zaobao-script-seen.json
+
+      - name: 提交对照文件
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add zaobao-script.json zaobao-script-seen.json
+          if git diff --cached --quiet; then
+            echo "无变更，跳过提交"
+          else
+            git commit -m "脚本早报：$(date -u -d '+8 hours' +%F) 对照版"
+            git push
+          fi
+
+      - name: 刷新 jsDelivr 缓存
+        run: |
+          curl -s "https://purge.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/zaobao-script.json" || true
+          curl -s "https://purge.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/zaobao-script-seen.json" || true
