@@ -1,1 +1,11 @@
-{"apkMirrors":[],"apkUrl":"https://muse.ai/files/1491998767324576/2210075049936050/98u3dk3za303zkizzlxq1196/yuan-yan-yao-cha-xun-android-release-v2.apk","app":"yaopin","notes":"打开自动提示新版；代码混淆加固。","updatedAt":"2026-12-04","versionCode":2,"versionName":"1.0.1"}
+{
+ "apkMirrors": [
+  "https://muse.ai/files/1491998767324576/2210075049936050/98u3dk3za303zkizzlxq1196/yuan-yan-yao-cha-xun-android-release-v2.apk"
+ ],
+ "apkUrl": "https://muse.ai/files/1491998767324576/2180702159483007/7wy1r3vlcj0d10ic0kywzqwv/yuan-yan-yao-cha-xun-android-release-v2.apk",
+ "app": "yaopin",
+ "notes": "打开自动提示新版；代码混淆加固。",
+ "updatedAt": "2026-12-04",
+ "versionCode": 2,
+ "versionName": "1.0.1"
+}
