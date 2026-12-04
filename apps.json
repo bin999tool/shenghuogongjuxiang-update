@@ -8,6 +8,16 @@
           "path": "announcement.json"
         },
         {
+          "kind": "ads",
+          "label": "广告管理",
+          "path": "toolbox-ads.json"
+        },
+        {
+          "kind": "stats",
+          "label": "使用统计",
+          "path": "stats"
+        },
+        {
           "kind": "push",
           "label": "推送文案",
           "path": "push-config.json"
@@ -30,6 +40,16 @@
           "kind": "announcement",
           "label": "公告管理",
           "path": "drug-announcement.json"
+        },
+        {
+          "kind": "ads",
+          "label": "广告管理",
+          "path": "ads.json"
+        },
+        {
+          "kind": "stats",
+          "label": "使用统计",
+          "path": "stats"
         },
         {
           "kind": "drugs",
