@@ -1,11 +1,11 @@
 {
   "app": "shenghuogongjuxiang",
-  "versionCode": 13,
-  "versionName": "1.4.6",
-  "apkUrl": "https://muse.ai/files/1491998767324576/1788842085552767/g1t0mp8rkjz8yza0a9dx0aug/sheng-huo-gong-ju-xiang-android-release-v10.3.apk",
+  "versionCode": 14,
+  "versionName": "1.4.7",
+  "apkUrl": "https://muse.ai/files/1491998767324576/1465468541773753/hqhhoh44rbxga1gadxpwxm7j/sheng-huo-gong-ju-xiang-android-release-v10.4.apk",
   "apkMirrors": [
-    "https://muse.ai/files/1491998767324576/1559863662633862/kvlz0rgdgotya0v92wlacuy2/sheng-huo-gong-ju-xiang-android-release-v10.2.apk",
-    "https://muse.ai/files/1491998767324576/1401327848545104/900g69022og017x7xvgh0pak/sheng-huo-gong-ju-xiang-android-release-v10.1.apk"
+    "https://muse.ai/files/1491998767324576/1788842085552767/g1t0mp8rkjz8yza0a9dx0aug/sheng-huo-gong-ju-xiang-android-release-v10.3.apk",
+    "https://muse.ai/files/1491998767324576/1559863662633862/kvlz0rgdgotya0v92wlacuy2/sheng-huo-gong-ju-xiang-android-release-v10.2.apk"
   ],
   "manifestFileUrl": "https://muse.ai/files/1491998767324576/2425122851647259/lffn7zusvfaxyz5wgyncbk68/update-manifest.json",
   "notes": "修复已知问题。",
