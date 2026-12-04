@@ -1,1 +1,11 @@
-{"apkMirrors":["https://muse.ai/files/1491998767324576/2210075049936050/98u3dk3za303zkizzlxq1196/yuan-yan-yao-cha-xun-android-release-v2.apk"],"apkUrl":"https://muse.ai/files/1491998767324576/2332908617494543/eq3kumgiyxv0l1696q4bebsz/yuan-yan-yao-cha-xun-android-release-v3.apk","app":"yaopin","notes":"新增公告显示。","updatedAt":"2026-12-04","versionCode":3,"versionName":"1.0.2"}
+{
+  "apkMirrors": [
+    "https://muse.ai/files/1491998767324576/2210075049936050/98u3dk3za303zkizzlxq1196/yuan-yan-yao-cha-xun-android-release-v2.apk"
+  ],
+  "apkUrl": "https://muse.ai/files/1491998767324576/2332908617494543/eq3kumgiyxv0l1696q4bebsz/yuan-yan-yao-cha-xun-android-release-v3.apk",
+  "app": "yaopin",
+  "notes": "修复已知问题。",
+  "updatedAt": "2026-12-04",
+  "versionCode": 3,
+  "versionName": "1.0.2"
+}
