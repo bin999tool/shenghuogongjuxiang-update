@@ -5,7 +5,7 @@
   ],
   "apkUrl": "https://muse.ai/files/1491998767324576/1121464590758664/mijek2srl54y42an9tu8aq2m/app-guan-li-tai-android-release-v3.7.apk",
   "app": "admin",
-  "notes": "公告可查看历史记录；发布时可选弹窗或公告中心。",
+  "notes": "修复已知问题。",
   "updatedAt": "2026-12-04",
   "versionCode": 10,
   "versionName": "1.1.7"
