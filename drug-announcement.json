@@ -1,9 +1,9 @@
 {
-  "body": "测试公告",
-  "enabled": true,
+  "body": "",
+  "enabled": false,
   "id": "2026-12-04-01",
   "linkTarget": "none",
   "linkText": "",
-  "title": "测试",
-  "updatedAt": "2026-12-04T08:59:36.172360"
+  "title": "",
+  "updatedAt": "2026-12-04T09:03:50.183018"
 }
