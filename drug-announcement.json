@@ -1,14 +1,28 @@
 {
   "body": "哦哦哦哦",
-  "enabled": true,
+  "enabled": false,
   "id": "2026-12-04-01",
   "linkTarget": "none",
   "linkText": "",
   "title": "测试",
   "displayMode": "popup",
   "createdAt": "2026-12-04T11:00:00.135276",
-  "updatedAt": "2026-12-04T11:00:00.135276",
-  "withdrawnAt": "",
-  "status": "active",
-  "history": []
+  "updatedAt": "2026-12-05T01:16:42.284768",
+  "withdrawnAt": "2026-12-05T01:16:42.284768",
+  "status": "withdrawn",
+  "history": [
+    {
+      "enabled": false,
+      "id": "2026-12-04-01",
+      "title": "测试",
+      "body": "哦哦哦哦",
+      "linkText": "",
+      "linkTarget": "none",
+      "displayMode": "popup",
+      "createdAt": "2026-12-04T11:00:00.135276",
+      "updatedAt": "2026-12-04T11:00:00.135276",
+      "withdrawnAt": "2026-12-05T01:16:42.284768",
+      "status": "withdrawn"
+    }
+  ]
 }
