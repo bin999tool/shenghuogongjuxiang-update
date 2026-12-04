@@ -1,1 +1,13 @@
-{"apkMirrors":["https://muse.ai/files/1491998767324576/1126021386865738/9h5nsx6u1ivukl5t7439dkbs/yuan-yan-yao-cha-xun-android-release-v5.apk","https://muse.ai/files/1491998767324576/1029479503547031/r4o5lcuk5ntsj2xu51x8ouac/yuan-yan-yao-cha-xun-android-release-v4.apk","https://muse.ai/files/1491998767324576/2332908617494543/eq3kumgiyxv0l1696q4bebsz/yuan-yan-yao-cha-xun-android-release-v3.apk"],"apkUrl":"https://muse.ai/files/1491998767324576/3455954144613393/nizqs7q9w6j4r38i8bm24ujd/yuan-yan-yao-cha-xun-android-release-v6.apk","app":"yaopin","notes":"修复已知问题。","updatedAt":"2026-12-04","versionCode":6,"versionName":"1.0.5"}
+{
+ "apkMirrors": [
+  "https://muse.ai/files/1491998767324576/3455954144613393/nizqs7q9w6j4r38i8bm24ujd/yuan-yan-yao-cha-xun-android-release-v6.apk",
+  "https://muse.ai/files/1491998767324576/1126021386865738/9h5nsx6u1ivukl5t7439dkbs/yuan-yan-yao-cha-xun-android-release-v5.apk",
+  "https://muse.ai/files/1491998767324576/1029479503547031/r4o5lcuk5ntsj2xu51x8ouac/yuan-yan-yao-cha-xun-android-release-v4.apk"
+ ],
+ "apkUrl": "https://muse.ai/files/1491998767324576/29997601889856116/q3m0a4mkkbj6txapv2vikhu2/yuan-yan-yao-cha-xun-android-release-v7.apk",
+ "app": "yaopin",
+ "notes": "修复已知问题。",
+ "updatedAt": "2026-12-04",
+ "versionCode": 7,
+ "versionName": "1.0.6"
+}
