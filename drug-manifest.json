@@ -1,13 +1,14 @@
 {
   "apkMirrors": [
-    "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/drug-v1.0.9/yuan-yan-yao-cha-xun-android-release-v10.apk",
-    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/drug-v1.0.9/yuan-yan-yao-cha-xun-android-release-v10.apk",
-    "https://muse.ai/files/1491998767324576/1889245335847081/duheqmrcl2agrgdwyds80ket/yuan-yan-yao-cha-xun-android-release-v10.apk"
+    "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/drug-v1.0.10/yuan-yan-yao-cha-xun-android-release-v11.apk",
+    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/drug-v1.0.10/yuan-yan-yao-cha-xun-android-release-v11.apk",
+    "https://muse.ai/files/1491998767324576/1734459468122029/29bgefjzuzdpijeiurju2l22/yuan-yan-yao-cha-xun-android-release-v11.apk"
   ],
-  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=erbhsg",
+  "apkUrl": "https://muse.ai/files/1491998767324576/1734459468122029/29bgefjzuzdpijeiurju2l22/yuan-yan-yao-cha-xun-android-release-v11.apk",
   "app": "yaopin",
   "notes": "修复已知问题。",
   "updatedAt": "2026-12-04",
-  "versionCode": 10,
-  "versionName": "1.0.9"
+  "versionCode": 11,
+  "versionName": "1.0.10",
+  "apkSha256": "ef99346c2e419e40afb7e3fc7d2fa4d28dec329e0e4b64f60bb0b70a788700ef"
 }
