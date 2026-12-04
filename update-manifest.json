@@ -4,8 +4,9 @@
   "versionName": "1.4.10",
   "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=bjwgiz",
   "apkMirrors": [
-    "https://muse.ai/files/1491998767324576/1153420270933139/9owjagw9031nodez4zgpz88l/sheng-huo-gong-ju-xiang-android-release-v10.7.apk",
-    "https://muse.ai/files/1491998767324576/1867869161121314/omo2h1url288bx8apbdypxd1/sheng-huo-gong-ju-xiang-android-release-v10.6.apk"
+    "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/toolbox-v1.4.10/sheng-huo-gong-ju-xiang-android-release-v10.7.apk",
+    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/toolbox-v1.4.10/sheng-huo-gong-ju-xiang-android-release-v10.7.apk",
+    "https://muse.ai/files/1491998767324576/1153420270933139/9owjagw9031nodez4zgpz88l/sheng-huo-gong-ju-xiang-android-release-v10.7.apk"
   ],
   "manifestFileUrl": "https://muse.ai/files/1491998767324576/2425122851647259/lffn7zusvfaxyz5wgyncbk68/update-manifest.json",
   "notes": "修复已知问题。",
