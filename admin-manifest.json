@@ -1,14 +1,14 @@
 {
   "apkMirrors": [
-    "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/admin-v1.1.13/app-guan-li-tai-android-release-v3.13.apk",
-    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/admin-v1.1.13/app-guan-li-tai-android-release-v3.13.apk",
-    "https://muse.ai/files/1491998767324576/1628461208596494/u0u6jqbhmmsuldraey5t8qnv/app-guan-li-tai-android-release-v3.13.apk"
+    "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/admin-v1.1.14/app-guan-li-tai-android-release-v3.14.apk",
+    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/admin-v1.1.14/app-guan-li-tai-android-release-v3.14.apk",
+    "https://muse.ai/files/1491998767324576/3199332317079734/yyflhhkgs0j8tppmnnfwqrtk/app-guan-li-tai-android-release-v3.14.apk"
   ],
-  "apkUrl": "https://muse.ai/files/1491998767324576/1628461208596494/u0u6jqbhmmsuldraey5t8qnv/app-guan-li-tai-android-release-v3.13.apk",
+  "apkUrl": "https://muse.ai/files/1491998767324576/3199332317079734/yyflhhkgs0j8tppmnnfwqrtk/app-guan-li-tai-android-release-v3.14.apk",
   "app": "admin",
   "notes": "修复已知问题。",
   "updatedAt": "2026-12-04",
-  "versionCode": 16,
-  "versionName": "1.1.13",
-  "apkSha256": "653fc9509a4d0b09a27e51cf125770e0a599b9d7a467cee94c179be765e68707"
+  "versionCode": 17,
+  "versionName": "1.1.14",
+  "apkSha256": "5410568b44fcc211077bc8be280adb2aa3b435adadcd2e2a6baf5c8887169d00"
 }
