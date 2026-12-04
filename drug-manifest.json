@@ -1,12 +1,9 @@
 {
   "apkMirrors": [
-    "https://aik.alwaysdata.net/r2drive/s.php?c=8rbj5h",
-    "https://muse.ai/files/1491998767324576/1688246239412746/y94ilrkq3lc1muwcebq5rpcv/yuan-yan-yao-cha-xun-android-release-v9.apk",
-    "https://muse.ai/files/1491998767324576/1628635839061351/cuym4fqsppnzq0za5lflimnf/yuan-yan-yao-cha-xun-android-release-v8.apk",
-    "https://muse.ai/files/1491998767324576/29997601889856116/q3m0a4mkkbj6txapv2vikhu2/yuan-yan-yao-cha-xun-android-release-v7.apk",
-    "https://muse.ai/files/1491998767324576/3455954144613393/nizqs7q9w6j4r38i8bm24ujd/yuan-yan-yao-cha-xun-android-release-v6.apk"
+    "https://muse.ai/files/1491998767324576/1889245335847081/duheqmrcl2agrgdwyds80ket/yuan-yan-yao-cha-xun-android-release-v10.apk",
+    "https://muse.ai/files/1491998767324576/1688246239412746/y94ilrkq3lc1muwcebq5rpcv/yuan-yan-yao-cha-xun-android-release-v9.apk"
   ],
-  "apkUrl": "https://muse.ai/files/1491998767324576/1889245335847081/duheqmrcl2agrgdwyds80ket/yuan-yan-yao-cha-xun-android-release-v10.apk",
+  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=erbhsg",
   "app": "yaopin",
   "notes": "修复已知问题。",
   "updatedAt": "2026-12-04",
