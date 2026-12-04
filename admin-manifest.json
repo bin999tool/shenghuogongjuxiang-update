@@ -1,12 +1,12 @@
 {
   "apkMirrors": [
-    "https://muse.ai/files/1491998767324576/1136207499324280/bya2t1pozgiw6x7kpnlij1s4/app-guan-li-tai-android-release-v3.5.apk",
-    "https://muse.ai/files/1491998767324576/1153170887119559/j7k0puvgdkf1dzuo6cxnn672/app-guan-li-tai-android-release-v3.4.apk"
+    "https://muse.ai/files/1491998767324576/1621403495938210/233g8aonwkm4hw5ozdgc3svq/app-guan-li-tai-android-release-v3.6.apk",
+    "https://muse.ai/files/1491998767324576/1136207499324280/bya2t1pozgiw6x7kpnlij1s4/app-guan-li-tai-android-release-v3.5.apk"
   ],
-  "apkUrl": "https://muse.ai/files/1491998767324576/1621403495938210/233g8aonwkm4hw5ozdgc3svq/app-guan-li-tai-android-release-v3.6.apk",
+  "apkUrl": "https://muse.ai/files/1491998767324576/1121464590758664/mijek2srl54y42an9tu8aq2m/app-guan-li-tai-android-release-v3.7.apk",
   "app": "admin",
-  "notes": "去掉网络诊断；发布不再久等；药品APP可发公告。",
+  "notes": "公告可查看历史记录；发布时可选弹窗或公告中心。",
   "updatedAt": "2026-12-04",
-  "versionCode": 9,
-  "versionName": "1.1.6"
+  "versionCode": 10,
+  "versionName": "1.1.7"
 }
