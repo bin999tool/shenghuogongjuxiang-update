@@ -1,7 +1,8 @@
 {
   "apkMirrors": [
-    "https://muse.ai/files/1491998767324576/1889245335847081/duheqmrcl2agrgdwyds80ket/yuan-yan-yao-cha-xun-android-release-v10.apk",
-    "https://muse.ai/files/1491998767324576/1688246239412746/y94ilrkq3lc1muwcebq5rpcv/yuan-yan-yao-cha-xun-android-release-v9.apk"
+    "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/drug-v1.0.9/yuan-yan-yao-cha-xun-android-release-v10.apk",
+    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/drug-v1.0.9/yuan-yan-yao-cha-xun-android-release-v10.apk",
+    "https://muse.ai/files/1491998767324576/1889245335847081/duheqmrcl2agrgdwyds80ket/yuan-yan-yao-cha-xun-android-release-v10.apk"
   ],
   "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=erbhsg",
   "app": "yaopin",
