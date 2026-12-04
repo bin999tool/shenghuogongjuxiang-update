@@ -1,14 +1,14 @@
 {
   "app": "shenghuogongjuxiang",
-  "versionCode": 11,
-  "versionName": "1.4.4",
-  "apkUrl": "https://muse.ai/files/1491998767324576/1401327848545104/900g69022og017x7xvgh0pak/sheng-huo-gong-ju-xiang-android-release-v10.1.apk",
+  "versionCode": 12,
+  "versionName": "1.4.5",
+  "apkUrl": "https://muse.ai/files/1491998767324576/1559863662633862/kvlz0rgdgotya0v92wlacuy2/sheng-huo-gong-ju-xiang-android-release-v10.2.apk",
   "apkMirrors": [
-    "https://muse.ai/files/1491998767324576/2370000147108999/sux08i9zy5kyld1kretmxoc5/sheng-huo-gong-ju-xiang-android-release-v10.apk",
-    "https://muse.ai/files/1491998767324576/1867317361279037/87tykt2aijsphgbamprz33va/sheng-huo-gong-ju-xiang-android-release-v9.apk"
+    "https://muse.ai/files/1491998767324576/1401327848545104/900g69022og017x7xvgh0pak/sheng-huo-gong-ju-xiang-android-release-v10.1.apk",
+    "https://muse.ai/files/1491998767324576/2370000147108999/sux08i9zy5kyld1kretmxoc5/sheng-huo-gong-ju-xiang-android-release-v10.apk"
   ],
   "manifestFileUrl": "https://muse.ai/files/1491998767324576/2425122851647259/lffn7zusvfaxyz5wgyncbk68/update-manifest.json",
-  "notes": "新增公告显示与公告推送；修复更新提示可能被旧缓存挡住的问题。",
+  "notes": "公告改为公告中心页面；重要公告可弹窗提醒。",
   "updatedAt": "2026-12-04",
   "data": {
     "dataUpdatedAt": "2026-12-04T07:35:30+08:00",
