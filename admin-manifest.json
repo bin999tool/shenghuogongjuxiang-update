@@ -1,14 +1,12 @@
 {
   "apkMirrors": [
-    "https://muse.ai/files/1491998767324576/2372390693515707/yopqplr3gd7cfknujkzz8xj5/app-guan-li-tai-android-release-v3.10.apk",
-    "https://muse.ai/files/1491998767324576/1108618085561554/iocnjpn36lcg1rofzfa3ltzp/app-guan-li-tai-android-release-v3.9.apk",
-    "https://muse.ai/files/1491998767324576/1465616438459639/6z3yyisp46qc3wo95xxsin4v/app-guan-li-tai-android-release-v3.8.apk",
-    "https://muse.ai/files/1491998767324576/1121464590758664/mijek2srl54y42an9tu8aq2m/app-guan-li-tai-android-release-v3.7.apk"
+    "https://muse.ai/files/1491998767324576/1518391336816662/i6si3nlaamlw1k62h89063ia/app-guan-li-tai-android-release-v3.12.apk",
+    "https://muse.ai/files/1491998767324576/2189638305248886/5ppme1akfpktomnpymgatxc4/app-guan-li-tai-android-release-v3.11.apk"
   ],
-  "apkUrl": "https://muse.ai/files/1491998767324576/2189638305248886/5ppme1akfpktomnpymgatxc4/app-guan-li-tai-android-release-v3.11.apk",
+  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=4iiabk",
   "app": "admin",
   "notes": "修复已知问题。",
   "updatedAt": "2026-12-04",
-  "versionCode": 14,
-  "versionName": "1.1.11"
+  "versionCode": 15,
+  "versionName": "1.1.12"
 }
