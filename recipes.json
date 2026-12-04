@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "updatedAt": "2026-12-04",
  "imageProvenance": "recipes-real-v2/provenance.json",
  "recipes": [
@@ -50,15 +50,27 @@
    "tips": "炖牛肉一定要加热水，冷水会让肉质发紧；汤留宽一点，拌面才够味。",
    "mainImage": "recipes-real-v2/niuroumian/main.jpg",
    "stepImages": [
-    "recipes/niuroumian/step-1.jpg",
+    "recipes-real-v2/niuroumian/step-1.jpg",
     "",
-    "recipes/niuroumian/step-2.jpg",
-    "recipes/niuroumian/step-3.jpg"
+    "recipes-real-v2/niuroumian/step-3.jpg",
+    "recipes-real-v2/niuroumian/step-4.jpg"
    ],
    "sp": "niuroumian",
    "hidden": false,
    "mainImageCredit": "Benoît Prieur · CC0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Beef_Noodle_Soup_(braised_beef_shank,_mustard_greens,_baby_bok_choy)_July_2023.JPG"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Beef_Noodle_Soup_(braised_beef_shank,_mustard_greens,_baby_bok_choy)_July_2023.JPG",
+   "imgBriefs": [
+    "一碗红烧牛肉面，牛肉块大块、汤色红亮、撒葱花香菜，热气腾腾",
+    "生牛腩块与姜片八角桂皮等香料摆在案板上",
+    "锅中牛肉块在红亮汤汁里小火炖煮，冒着热气",
+    "面条捞入碗中浇上牛肉汤的近景"
+   ],
+   "stepImageCredits": [
+    "Markus Spiske · CC0 1.0 · Openverse (rawpixel/rawpixel)",
+    "",
+    "E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+    "Jjj84206 · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "lanzhou",
@@ -103,15 +115,27 @@
    "tips": "汤清是兰州牛肉面的灵魂，全程小火、勤撇沫；辣椒油要香而不燥，温油慢炸辣椒面。",
    "mainImage": "recipes-real-v2/lanzhou/main.jpg",
    "stepImages": [
-    "recipes/lanzhou/step-1.jpg",
+    "recipes-real-v2/lanzhou/step-1.jpg",
     "",
-    "recipes/lanzhou/step-2.jpg",
-    "recipes/lanzhou/step-3.jpg"
+    "recipes-real-v2/lanzhou/step-3.jpg",
+    "recipes-real-v2/lanzhou/step-4.jpg"
    ],
    "sp": "lanzhou",
    "hidden": false,
    "mainImageCredit": "Jiaqian AirplaneFan · CC BY 3.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Lanzhou_beef_noodles_soup_-_panoramio.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Lanzhou_beef_noodles_soup_-_panoramio.jpg",
+   "imgBriefs": [
+    "一碗兰州牛肉面，清汤、牛肉片、白萝卜片、红辣椒油、绿香菜",
+    "牛腱子肉与白萝卜香菜等食材",
+    "双手抻拉面条的动作特写，面条细长",
+    "清汤浇入面碗，牛肉片码放整齐"
+   ],
+   "stepImageCredits": [
+    "F Ceragioli · CC BY-SA 3.0 · Wikimedia Commons",
+    "",
+    "Fandwisdoywci · CC BY-SA 4.0 · Wikimedia Commons",
+    "Jiaqian AirplaneFan · CC BY 3.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "xiaomian",
@@ -157,15 +181,27 @@
    "tips": "底料先打在碗里是小面的规矩；面汤冲料能激发花椒和辣子的香气。",
    "mainImage": "recipes-real-v2/xiaomian/main.jpg",
    "stepImages": [
-    "recipes/xiaomian/step-1.jpg",
+    "recipes-real-v2/xiaomian/step-1.jpg",
     "",
-    "recipes/xiaomian/step-2.jpg",
-    "recipes/xiaomian/step-3.jpg"
+    "recipes-real-v2/xiaomian/step-3.jpg",
+    "recipes-real-v2/xiaomian/step-4.jpg"
    ],
    "sp": "xiaomian",
    "hidden": false,
    "mainImageCredit": "木下^ 俱欢颜* · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Mmexport1475514950705.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Mmexport1475514950705.jpg",
+   "imgBriefs": [
+    "一碗重庆小面，红油裹满面条，撒花生碎和葱花",
+    "小碗中红油辣椒、花椒粉、花生碎等调料",
+    "碱水面在滚水中煮制，筷子挑起",
+    "面条拌匀后红亮油润的特写"
+   ],
+   "stepImageCredits": [
+    "Liuxingy · CC BY-SA 4.0 · Wikimedia Commons",
+    "",
+    "ginnerobot · CC BY-SA 2.0 · Openverse/flickr",
+    "*_* · CC BY 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "dandanmian",
@@ -211,15 +247,27 @@
    "tips": "肉臊要炒干炒香，湿乎乎的肉臊会毁了整碗面；芝麻酱澥开是担担面香气的关键。",
    "mainImage": "recipes-real-v2/dandanmian/main.jpg",
    "stepImages": [
-    "recipes/dandanmian/step-1.jpg",
+    "recipes-real-v2/dandanmian/step-1.jpg",
     "",
-    "recipes/dandanmian/step-2.jpg",
-    "recipes/dandanmian/step-3.jpg"
+    "recipes-real-v2/dandanmian/step-3.jpg",
+    "recipes-real-v2/dandanmian/step-4.jpg"
    ],
    "sp": "dandanmian",
    "hidden": false,
    "mainImageCredit": "ZhengZhou · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Dandan_Noodles.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Dandan_Noodles.jpg",
+   "imgBriefs": [
+    "一碗担担面，肉臊堆在面上，红油芝麻酱汁，撒花生碎",
+    "猪肉末与芽菜芝麻酱等食材",
+    "锅中肉末炒成干香肉臊",
+    "面条拌开，肉臊与酱汁裹满面条"
+   ],
+   "stepImageCredits": [
+    "PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
+    "",
+    "Fandwisdoywci · CC BY-SA 4.0 · Wikimedia Commons",
+    "Guilhem Vellut from Paris, France · CC BY 2.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "zhajiangmian",
@@ -264,15 +312,27 @@
    "tips": "炸酱讲究小火慢炸，酱不炸透会有生酱味；肉丁带点肥，炸出来才香。",
    "mainImage": "recipes-real-v2/zhajiangmian/main.jpg",
    "stepImages": [
-    "recipes/zhajiangmian/step-1.jpg",
+    "recipes-real-v2/zhajiangmian/step-1.jpg",
     "",
-    "recipes/zhajiangmian/step-2.jpg",
-    "recipes/zhajiangmian/step-3.jpg"
+    "recipes-real-v2/zhajiangmian/step-3.jpg",
+    "recipes-real-v2/zhajiangmian/step-4.jpg"
    ],
    "sp": "zhajiangmian",
    "hidden": false,
    "mainImageCredit": "Hal_0005 · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Zhajiangmian_20180501.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Zhajiangmian_20180501.jpg",
+   "imgBriefs": [
+    "一碗炸酱面，面条上浇深褐色炸酱，配黄瓜丝菜码",
+    "五花肉丁与黄酱甜面酱等食材",
+    "锅中小火炸酱，酱色油亮冒泡",
+    "炸酱浇在面条上拌匀的特写"
+   ],
+   "stepImageCredits": [
+    "Love Pork · CC BY 2.0 · Openverse (flickr/flickr)",
+    "",
+    "Tim Patterson · CC BY-SA 2.0 · Openverse (flickr/flickr)",
+    "Ewan Munro from London, UK · CC BY-SA 2.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "youpomian",
@@ -318,15 +378,27 @@
    "tips": "油要烧到冒烟再泼，温度不够辣椒面只有生辣味；醋沿碗边淋，酸香更明显。",
    "mainImage": "recipes-real-v2/youpomian/main.jpg",
    "stepImages": [
-    "recipes/youpomian/step-1.jpg",
+    "recipes-real-v2/youpomian/step-1.jpg",
     "",
-    "recipes/youpomian/step-2.jpg",
-    "recipes/youpomian/step-3.jpg"
+    "recipes-real-v2/youpomian/step-3.jpg",
+    "recipes-real-v2/youpomian/step-4.jpg"
    ],
    "sp": "youpomian",
    "hidden": false,
    "mainImageCredit": "Liuxingy · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E6%B2%B9%E6%B3%BC%E6%89%AF%E9%9D%A2.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E6%B2%B9%E6%B3%BC%E6%89%AF%E9%9D%A2.jpg",
+   "imgBriefs": [
+    "一碗油泼面，宽面裹红油，辣椒面蒜末葱花铺面",
+    "宽面条与辣椒面蒜末等食材",
+    "热油浇在辣椒面上的瞬间，油花四溅",
+    "拌匀的油泼面红亮诱人"
+   ],
+   "stepImageCredits": [
+    "Fandwisdoywci · CC BY-SA 4.0 · Wikimedia Commons",
+    "",
+    "Liuxingy · CC BY-SA 4.0 · Wikimedia Commons",
+    "syctown · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "yangchunmian",
@@ -370,15 +442,27 @@
    "tips": "阳春面吃的是汤底的鲜，猪油和葱花是灵魂；面汤比清水更香。",
    "mainImage": "recipes-real-v2/yangchunmian/main.jpg",
    "stepImages": [
-    "recipes/yangchunmian/step-1.jpg",
+    "recipes-real-v2/yangchunmian/step-1.jpg",
     "",
-    "recipes/yangchunmian/step-2.jpg",
-    "recipes/yangchunmian/step-3.jpg"
+    "recipes-real-v2/yangchunmian/step-3.jpg",
+    "recipes-real-v2/yangchunmian/step-4.jpg"
    ],
    "sp": "yangchunmian",
    "hidden": false,
    "mainImageCredit": "Jun · CC BY 2.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:ChineseNoodles.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:ChineseNoodles.jpg",
+   "imgBriefs": [
+    "一碗阳春面，清汤细面，葱花点缀，汤色清亮",
+    "细面条与小葱猪油等简单食材",
+    "面条在滚水中煮制",
+    "清汤冲开葱花猪油的面碗特写"
+   ],
+   "stepImageCredits": [
+    "eprebys · CC BY 2.0 · Openverse/flickr",
+    "",
+    "boo_licious · CC BY 2.0 · Openverse/flickr",
+    "Gary Soup · CC BY 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "congyoumian",
@@ -421,15 +505,27 @@
    "tips": "炸葱油火候要稳，焦黄而不黑；葱段一定要擦干水分，否则油会溅。",
    "mainImage": "recipes-real-v2/congyoumian/main.jpg",
    "stepImages": [
-    "recipes/congyoumian/step-1.jpg",
+    "recipes-real-v2/congyoumian/step-1.jpg",
     "",
-    "recipes/congyoumian/step-2.jpg",
-    "recipes/congyoumian/step-3.jpg"
+    "",
+    "recipes-real-v2/congyoumian/step-4.jpg"
    ],
    "sp": "congyoumian",
    "hidden": false,
    "mainImageCredit": "HanWei's EXP from (optional) · CC BY-SA 2.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Shanghai_oil_noodle.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Shanghai_oil_noodle.jpg",
+   "imgBriefs": [
+    "一碗葱油拌面，面条油亮，焦黄葱段铺面",
+    "大把小葱与面条生抽等食材",
+    "锅中小火炸葱油，葱段金黄",
+    "葱油酱浇在面条上拌匀"
+   ],
+   "stepImageCredits": [
+    "Jakub Kapusnak · CC0 · Openverse/rawpixel",
+    "",
+    "",
+    "Suginami · CC0 · Openverse/wikimedia"
+   ]
   },
   {
    "id": "reganmian",
@@ -473,15 +569,27 @@
    "tips": "热干面要趁热拌，凉了芝麻酱就坨；面条沥干水分酱才挂得住。",
    "mainImage": "recipes-real-v2/reganmian/main.jpg",
    "stepImages": [
-    "recipes/reganmian/step-1.jpg",
+    "recipes-real-v2/reganmian/step-1.jpg",
     "",
-    "recipes/reganmian/step-2.jpg",
-    "recipes/reganmian/step-3.jpg"
+    "recipes-real-v2/reganmian/step-3.jpg",
+    "recipes-real-v2/reganmian/step-4.jpg"
    ],
    "sp": "reganmian",
    "hidden": false,
    "mainImageCredit": "ZhengZhou · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Hot_Dry_Noodles.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Hot_Dry_Noodles.jpg",
+   "imgBriefs": [
+    "一碗热干面，芝麻酱裹满面条，撒萝卜干酸豆角葱花",
+    "碱水面与芝麻酱萝卜干等食材",
+    "面条煮好沥水冒热气",
+    "芝麻酱拌面的特写，酱汁浓稠"
+   ],
+   "stepImageCredits": [
+    "Gilabrand · CC BY-SA 3.0 · Wikimedia Commons",
+    "",
+    "quinn.anya · CC BY-SA 2.0 · Openverse (flickr/flickr)",
+    "ZhengZhou · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "daoxiaomian",
@@ -525,15 +633,27 @@
    "tips": "面团要硬、要醒透；削面时刀口贴着面团滑，面片才薄厚均匀。",
    "mainImage": "recipes-real-v2/daoxiaomian/main.jpg",
    "stepImages": [
-    "recipes/daoxiaomian/step-1.jpg",
+    "recipes-real-v2/daoxiaomian/step-1.jpg",
     "",
-    "recipes/daoxiaomian/step-2.jpg",
-    "recipes/daoxiaomian/step-3.jpg"
+    "recipes-real-v2/daoxiaomian/step-3.jpg",
+    "recipes-real-v2/daoxiaomian/step-4.jpg"
    ],
    "sp": "daoxiaomian",
    "hidden": false,
    "mainImageCredit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Daoxiaomian_at_Beixinqiao,_Beijing_(20201011183536).jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Daoxiaomian_at_Beixinqiao,_Beijing_(20201011183536).jpg",
+   "imgBriefs": [
+    "一碗刀削面，面片宽厚，浇番茄鸡蛋卤",
+    "面粉面团与番茄鸡蛋食材",
+    "手持面团用刀削面入锅的动作",
+    "刀削面捞出浇卤的特写"
+   ],
+   "stepImageCredits": [
+    "Didriks · CC BY 2.0 · Openverse/flickr",
+    "",
+    "timquijano · CC BY 2.0 · Openverse/flickr",
+    "Gary Soup · CC BY 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "chaomian",
@@ -578,15 +698,27 @@
    "tips": "面条先煮八分熟是炒面不坨的关键；全程大火，锅气才足。",
    "mainImage": "recipes-real-v2/chaomian/main.jpg",
    "stepImages": [
-    "recipes/chaomian/step-1.jpg",
+    "recipes-real-v2/chaomian/step-1.jpg",
     "",
-    "recipes/chaomian/step-2.jpg",
-    "recipes/chaomian/step-3.jpg"
+    "recipes-real-v2/chaomian/step-3.jpg",
+    "recipes-real-v2/chaomian/step-4.jpg"
    ],
    "sp": "chaomian",
    "hidden": false,
    "mainImageCredit": "Andy Li · CC0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Chow_Mein_with_pork_-_Unithai_2025-07-30.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Chow_Mein_with_pork_-_Unithai_2025-07-30.jpg",
+   "imgBriefs": [
+    "一盘家常炒面，面条金黄，配包菜胡萝卜丝和鸡蛋",
+    "面条与包菜胡萝卜鸡蛋食材",
+    "锅中大火翻炒面条和蔬菜",
+    "炒面出锅装盘，热气腾腾"
+   ],
+   "stepImageCredits": [
+    "Vegan Feast Catering · CC BY 2.0 · Openverse/flickr",
+    "",
+    "Martin Cathrae · CC BY-SA 2.0 · Openverse/flickr",
+    "Rex Roof · CC BY 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "liangmian",
@@ -631,15 +763,27 @@
    "tips": "面条过凉水后一定要沥干再拌油，否则酱汁挂不住还出水。",
    "mainImage": "recipes-real-v2/liangmian/main.jpg",
    "stepImages": [
-    "recipes/liangmian/step-1.jpg",
+    "recipes-real-v2/liangmian/step-1.jpg",
     "",
-    "recipes/liangmian/step-2.jpg",
-    "recipes/liangmian/step-3.jpg"
+    "recipes-real-v2/liangmian/step-3.jpg",
+    "recipes-real-v2/liangmian/step-4.jpg"
    ],
    "sp": "liangmian",
    "hidden": false,
    "mainImageCredit": "T.Tseng · CC BY 2.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Cold_Sesame_Noodles,_shredded_chicken,_pickled_cucumbers,_crispy_garlic,_crushed_peanuts,_scallions,_sesame_dressing,_chicken_broth,_yu_choy_(31967905702).jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Cold_Sesame_Noodles,_shredded_chicken,_pickled_cucumbers,_crispy_garlic,_crushed_peanuts,_scallions,_sesame_dressing,_chicken_broth,_yu_choy_(31967905702).jpg",
+   "imgBriefs": [
+    "一盘鸡丝凉面，面条清爽，鸡丝黄瓜丝码放整齐，淋麻酱红油",
+    "鸡胸肉黄瓜与面条食材",
+    "面条过凉水沥干",
+    "凉面拌匀，酱汁裹满面条"
+   ],
+   "stepImageCredits": [
+    "Suginami · CC BY-SA 4.0 · Wikimedia Commons",
+    "",
+    "Kari Sullivan from Austin, TX · CC BY 2.0 · Wikimedia Commons",
+    "T.Tseng · CC BY 2.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "mifen",
@@ -683,15 +827,27 @@
    "tips": "桂林米粉讲究干拌吃卤香，卤水是灵魂；米粉现烫现吃最爽滑。",
    "mainImage": "recipes-real-v2/mifen/main.jpg",
    "stepImages": [
-    "recipes/mifen/step-1.jpg",
+    "recipes-real-v2/mifen/step-1.jpg",
     "",
-    "recipes/mifen/step-2.jpg",
-    "recipes/mifen/step-3.jpg"
+    "recipes-real-v2/mifen/step-3.jpg",
+    "recipes-real-v2/mifen/step-4.jpg"
    ],
    "sp": "mifen",
    "hidden": false,
    "mainImageCredit": "Popo le Chien · CC0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Guilin_mifan.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Guilin_mifan.jpg",
+   "imgBriefs": [
+    "一碗桂林米粉，米粉油亮，码脆皮牛肉酸豆角花生米",
+    "干米粉与脆皮五花肉酸豆角食材",
+    "米粉在滚水中烫制",
+    "米粉拌卤水码料的特写"
+   ],
+   "stepImageCredits": [
+    "Gaurav Dhwaj Khadka · CC BY-SA 4.0 · Wikimedia Commons",
+    "",
+    "Flickr user gigijin · CC BY-SA 2.0 · Wikimedia Commons",
+    "Gary Soup · CC BY 2.0 · Openverse (flickr/flickr)"
+   ]
   },
   {
    "id": "huiguorou",
@@ -734,15 +890,27 @@
    "tips": "肉片煸出灯盏窝是回锅肉的标志；蒜苗分根叶，根先下、叶后下。",
    "mainImage": "recipes-real-v2/huiguorou/main.jpg",
    "stepImages": [
-    "recipes/huiguorou/step-1.jpg",
+    "recipes-real-v2/huiguorou/step-1.jpg",
     "",
-    "recipes/huiguorou/step-2.jpg",
-    "recipes/huiguorou/step-3.jpg"
+    "",
+    "recipes-real-v2/huiguorou/step-4.jpg"
    ],
    "sp": "huiguorou",
    "hidden": false,
    "mainImageCredit": "Alpha from Melbourne, Australia · CC BY-SA 2.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Twice-cooked_Pork_%E5%9B%9E%E9%94%85%E8%82%89_(1648213963).jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Twice-cooked_Pork_%E5%9B%9E%E9%94%85%E8%82%89_(1648213963).jpg",
+   "imgBriefs": [
+    "一盘回锅肉，肉片卷曲油亮，蒜苗翠绿，红油裹面",
+    "五花肉与蒜苗豆瓣酱食材",
+    "锅中肉片煸炒吐油卷曲",
+    "回锅肉出锅装盘特写"
+   ],
+   "stepImageCredits": [
+    "avlxyz · CC BY-SA 2.0 · Wikimedia Commons",
+    "",
+    "",
+    "Alpha from Melbourne, Australia · CC BY-SA 2.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "gongbaojiding",
@@ -789,15 +957,27 @@
    "tips": "糊辣味靠干辣椒小火慢炸，炸糊了发苦；碗汁提前调好，下锅才不慌。",
    "mainImage": "recipes-real-v2/gongbaojiding/main.jpg",
    "stepImages": [
-    "recipes/gongbaojiding/step-1.jpg",
+    "recipes-real-v2/gongbaojiding/step-1.jpg",
     "",
-    "recipes/gongbaojiding/step-2.jpg",
-    "recipes/gongbaojiding/step-3.jpg"
+    "recipes-real-v2/gongbaojiding/step-3.jpg",
+    "recipes-real-v2/gongbaojiding/step-4.jpg"
    ],
    "sp": "gongbaojiding",
    "hidden": false,
    "mainImageCredit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Kung_Pao_Chicken_at_Yujiayan_Restaurant_(20230510123120).jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Kung_Pao_Chicken_at_Yujiayan_Restaurant_(20230510123120).jpg",
+   "imgBriefs": [
+    "一盘宫保鸡丁，鸡丁油亮，花生米金黄，干辣椒点缀",
+    "鸡腿肉丁与花生米干辣椒食材",
+    "锅中鸡丁与干辣椒花椒翻炒",
+    "宫保鸡丁收汁出锅特写"
+   ],
+   "stepImageCredits": [
+    "Fumikas Sagisavas · CC0 · Wikimedia Commons",
+    "",
+    "Afroswede · CC BY 2.0 · Openverse/flickr",
+    "C John Thompson · CC BY-SA 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "lajiaoro",
@@ -841,15 +1021,27 @@
    "tips": "辣椒先干煸出虎皮，香辣味才足；五花肉煸出油再下调料，肉香不腻。",
    "mainImage": "recipes-real-v2/lajiaoro/main.jpg",
    "stepImages": [
-    "recipes/lajiaoro/step-1.jpg",
     "",
-    "recipes/lajiaoro/step-2.jpg",
-    "recipes/lajiaoro/step-3.jpg"
+    "",
+    "",
+    "recipes-real-v2/lajiaoro/step-4.jpg"
    ],
    "sp": "lajiaoro",
    "hidden": false,
    "mainImageCredit": "Huangdan2060 · CC BY 3.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_fried_pork_with_pepper.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_fried_pork_with_pepper.jpg",
+   "imgBriefs": [
+    "一盘辣椒炒肉，辣椒虎皮微焦，肉片油亮",
+    "螺丝椒与五花肉蒜片食材",
+    "锅中辣椒干煸起虎皮",
+    "辣椒炒肉出锅，下饭诱人"
+   ],
+   "stepImageCredits": [
+    "",
+    "",
+    "",
+    "CHENG SHIYI · CC0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "duojiaoyutou",
@@ -893,15 +1085,27 @@
    "tips": "蒸鱼头水要开、火要大；蒸出的腥水倒掉，鱼才鲜而不腥。",
    "mainImage": "recipes-real-v2/duojiaoyutou/main.jpg",
    "stepImages": [
-    "recipes/duojiaoyutou/step-1.jpg",
+    "recipes-real-v2/duojiaoyutou/step-1.jpg",
     "",
-    "recipes/duojiaoyutou/step-2.jpg",
-    "recipes/duojiaoyutou/step-3.jpg"
+    "",
+    "recipes-real-v2/duojiaoyutou/step-4.jpg"
    ],
    "sp": "duojiaoyutou",
    "hidden": false,
    "mainImageCredit": "Christopher · CC BY 2.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Mashed_pepper_fish_head.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Mashed_pepper_fish_head.jpg",
+   "imgBriefs": [
+    "一盘剁椒鱼头，红剁椒铺满鱼头，葱花点缀",
+    "胖头鱼头与剁椒姜丝食材",
+    "鱼头铺剁椒入蒸锅",
+    "热油浇在剁椒鱼头上激香"
+   ],
+   "stepImageCredits": [
+    "Fumikas Sagisavas · CC0 · Wikimedia Commons",
+    "",
+    "",
+    "Christopher · CC BY 2.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "baiqieji",
@@ -944,15 +1148,27 @@
    "tips": "三提三放皮不破；冰水激过皮才爽脆。蘸料姜葱蓉是白切鸡的灵魂。",
    "mainImage": "recipes-real-v2/baiqieji/main.jpg",
    "stepImages": [
-    "recipes/baiqieji/step-1.jpg",
     "",
-    "recipes/baiqieji/step-2.jpg",
-    "recipes/baiqieji/step-3.jpg"
+    "",
+    "recipes-real-v2/baiqieji/step-3.jpg",
+    "recipes-real-v2/baiqieji/step-4.jpg"
    ],
    "sp": "baiqieji",
    "hidden": false,
    "mainImageCredit": "Ma KM Cindra · CC BY-SA 3.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:HK_food_%E7%99%BD%E5%88%87%E9%9B%9E_White_cut_chicken_%E5%A4%9A%E5%A4%9A%E9%A4%90%E5%BB%B3%E7%87%92%E8%85%8A%E9%A3%AF%E5%BA%97_More_%26_More_Restaurant_28-July-2011.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:HK_food_%E7%99%BD%E5%88%87%E9%9B%9E_White_cut_chicken_%E5%A4%9A%E5%A4%9A%E9%A4%90%E5%BB%B3%E7%87%92%E8%85%8A%E9%A3%AF%E5%BA%97_More_%26_More_Restaurant_28-July-2011.jpg",
+   "imgBriefs": [
+    "一盘白切鸡，鸡皮金黄油亮，斩件整齐，配姜葱蓉",
+    "整只三黄鸡与姜葱食材",
+    "整鸡在锅中浸煮",
+    "白切鸡斩件装盘特写"
+   ],
+   "stepImageCredits": [
+    "",
+    "",
+    "Roland from (optional) · CC BY 2.0 · Wikimedia Commons",
+    "Sjschen · CC BY-SA 3.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "qingzhenglu",
@@ -994,15 +1210,27 @@
    "tips": "蒸鱼时间按鱼大小算，一斤鱼约 8 分钟；腥水倒掉是去腥关键。",
    "mainImage": "recipes-real-v2/qingzhenglu/main.jpg",
    "stepImages": [
-    "recipes/qingzhenglu/step-1.jpg",
     "",
-    "recipes/qingzhenglu/step-2.jpg",
-    "recipes/qingzhenglu/step-3.jpg"
+    "",
+    "recipes-real-v2/qingzhenglu/step-3.jpg",
+    "recipes-real-v2/qingzhenglu/step-4.jpg"
    ],
    "sp": "qingzhenglu",
    "hidden": false,
    "mainImageCredit": "Kent Wang · CC BY-SA 2.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Chinese_Steamed_Perch.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Chinese_Steamed_Perch.jpg",
+   "imgBriefs": [
+    "一盘清蒸鲈鱼，鱼身完整，葱丝姜丝铺面，豉油清亮",
+    "新鲜鲈鱼与姜葱食材",
+    "鲈鱼入蒸锅蒸制",
+    "热油浇在鱼身葱丝上"
+   ],
+   "stepImageCredits": [
+    "",
+    "",
+    "star5112 · CC BY-SA 2.0 · Openverse/flickr",
+    "Matt Herradura Photography · CC BY 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "tangculiyu",
@@ -1046,15 +1274,27 @@
    "tips": "鱼身弯成弓形下锅是糖醋鲤鱼的造型关键；糖醋汁要现熬现浇，皮才脆。",
    "mainImage": "recipes-real-v2/tangculiyu/main.jpg",
    "stepImages": [
-    "recipes/tangculiyu/step-1.jpg",
+    "recipes-real-v2/tangculiyu/step-1.jpg",
     "",
-    "recipes/tangculiyu/step-2.jpg",
-    "recipes/tangculiyu/step-3.jpg"
+    "",
+    "recipes-real-v2/tangculiyu/step-4.jpg"
    ],
    "sp": "tangculiyu",
    "hidden": false,
    "mainImageCredit": "Suginami · CC0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC2024%EF%BC%88%E5%BE%B7%E5%B7%9E%EF%BC%89.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC2024%EF%BC%88%E5%BE%B7%E5%B7%9E%EF%BC%89.jpg",
+   "imgBriefs": [
+    "一盘糖醋鲤鱼，鱼身弓形金黄，糖醋汁红亮",
+    "鲤鱼与白糖香醋淀粉食材",
+    "鲤鱼在油锅中炸制定型",
+    "糖醋汁浇在炸鱼上"
+   ],
+   "stepImageCredits": [
+    "USFWS Mountain Prairie · Public domain · Wikimedia Commons",
+    "",
+    "",
+    "Steven Sun · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "conghaihai",
@@ -1099,15 +1339,27 @@
    "tips": "葱烧海参吃的是葱油香，葱段要炸到金黄不焦；海参别久烧，软烂就失了口感。",
    "mainImage": "recipes-real-v2/conghaihai/main.jpg",
    "stepImages": [
-    "recipes/conghaihai/step-1.jpg",
+    "recipes-real-v2/conghaihai/step-1.jpg",
     "",
-    "recipes/conghaihai/step-2.jpg",
-    "recipes/conghaihai/step-3.jpg"
+    "recipes-real-v2/conghaihai/step-3.jpg",
+    "recipes-real-v2/conghaihai/step-4.jpg"
    ],
    "sp": "conghaihai",
    "hidden": false,
    "mainImageCredit": "Zheng Zhou · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Braised_Guandong_Sea_Cucumber_with_Scallion_in_Sauce.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Braised_Guandong_Sea_Cucumber_with_Scallion_in_Sauce.jpg",
+   "imgBriefs": [
+    "一盘葱烧海参，海参乌亮，葱段金黄，芡汁明亮",
+    "水发海参与大葱食材",
+    "锅中小火炸葱段出葱油",
+    "海参烧制收汁装盘"
+   ],
+   "stepImageCredits": [
+    "Fumikas Sagisavas · CC0 · Wikimedia Commons",
+    "",
+    "avixyz · CC BY-SA 2.0 · Wikimedia Commons",
+    "Worldtravelwiki · CC BY-SA 3.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "shizit",
@@ -1151,15 +1403,27 @@
    "tips": "狮子头要手工切丁、慢炖不滚，丸子才嫩而不散；荸荠是清爽口感的秘密。",
    "mainImage": "recipes-real-v2/shizit/main.jpg",
    "stepImages": [
-    "recipes/shizit/step-1.jpg",
+    "recipes-real-v2/shizit/step-1.jpg",
     "",
-    "recipes/shizit/step-2.jpg",
-    "recipes/shizit/step-3.jpg"
+    "recipes-real-v2/shizit/step-3.jpg",
+    "recipes-real-v2/shizit/step-4.jpg"
    ],
    "sp": "shizit",
    "hidden": false,
    "mainImageCredit": "star5112 · CC BY-SA 2.0 · Flickr (via Openverse)",
-   "mainImageSource": "https://www.flickr.com/photos/24509941@N00/322712422"
+   "mainImageSource": "https://www.flickr.com/photos/24509941@N00/322712422",
+   "imgBriefs": [
+    "一碗清炖狮子头，大肉丸配青菜心，清汤",
+    "五花肉丁与荸荠青菜食材",
+    "手团大肉丸下锅慢炖",
+    "狮子头连汤盛出特写"
+   ],
+   "stepImageCredits": [
+    "Love Pork · CC BY 2.0 · Openverse/flickr",
+    "",
+    "Khanh Ha, Tran · CC BY-SA 4.0 · Wikimedia Commons",
+    "star5112 · CC BY-SA 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "dazhugansi",
@@ -1202,15 +1466,27 @@
    "tips": "干丝切得细、焯得透、汤要鲜，是大煮干丝的三件事；火腿丝提鲜别省。",
    "mainImage": "recipes-real-v2/dazhugansi/main.jpg",
    "stepImages": [
-    "recipes/dazhugansi/step-1.jpg",
+    "recipes-real-v2/dazhugansi/step-1.jpg",
     "",
-    "recipes/dazhugansi/step-2.jpg",
-    "recipes/dazhugansi/step-3.jpg"
+    "recipes-real-v2/dazhugansi/step-3.jpg",
+    "recipes-real-v2/dazhugansi/step-4.jpg"
    ],
    "sp": "dazhugansi",
    "hidden": false,
    "mainImageCredit": "Augapfel · by 2.0 · Openverse/flickr",
-   "mainImageSource": "https://www.flickr.com/photos/47038415@N00/325394414"
+   "mainImageSource": "https://www.flickr.com/photos/47038415@N00/325394414",
+   "imgBriefs": [
+    "一碗大煮干丝，干丝细如发，配火腿丝虾仁，清汤",
+    "豆腐干与火腿虾仁食材",
+    "豆腐干切细丝的刀工特写",
+    "干丝在高汤中煮制"
+   ],
+   "stepImageCredits": [
+    "Fumikas Sagisavas · CC0 · Wikimedia Commons",
+    "",
+    "Phoebe Lim · CC BY-SA 2.0 · Openverse/flickr",
+    "Augapfel · CC BY 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "dongporou",
@@ -1254,15 +1530,27 @@
    "tips": "东坡肉讲究慢火少水、黄酒代水大半，酒香渗进肉里才正宗。",
    "mainImage": "recipes-real-v2/dongporou/main.jpg",
    "stepImages": [
-    "recipes/dongporou/step-1.jpg",
+    "recipes-real-v2/dongporou/step-1.jpg",
     "",
-    "recipes/dongporou/step-2.jpg",
-    "recipes/dongporou/step-3.jpg"
+    "recipes-real-v2/dongporou/step-3.jpg",
+    "recipes-real-v2/dongporou/step-4.jpg"
    ],
    "sp": "dongporou",
    "hidden": false,
    "mainImageCredit": "Sjschen · CC BY-SA 3.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:DongPoRou.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:DongPoRou.jpg",
+   "imgBriefs": [
+    "一盘东坡肉，肉块方正红亮，皮面油润",
+    "五花肉块与黄酒冰糖食材",
+    "砂锅中五花肉小火慢炖",
+    "东坡肉收汁装盘特写"
+   ],
+   "stepImageCredits": [
+    "Peachyeung316 · CC BY-SA 4.0 · Wikimedia Commons",
+    "",
+    "Peachyeung316 · CC BY-SA 4.0 · Wikimedia Commons",
+    "Sjschen · CC BY-SA 3.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "longjingxiaren",
@@ -1305,15 +1593,27 @@
    "tips": "虾仁上浆冷藏是滑嫩的关键；茶汤别多，两勺提香即可，多了发苦。",
    "mainImage": "recipes-real-v2/longjingxiaren/main.jpg",
    "stepImages": [
-    "recipes/longjingxiaren/step-1.jpg",
+    "recipes-real-v2/longjingxiaren/step-1.jpg",
     "",
-    "recipes/longjingxiaren/step-2.jpg",
-    "recipes/longjingxiaren/step-3.jpg"
+    "recipes-real-v2/longjingxiaren/step-3.jpg",
+    "recipes-real-v2/longjingxiaren/step-4.jpg"
    ],
    "sp": "longjingxiaren",
    "hidden": false,
    "mainImageCredit": "猫猫的日记本 · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Longjing_prawns_in_Hangzhou_Restaurant_2015-07.JPG"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Longjing_prawns_in_Hangzhou_Restaurant_2015-07.JPG",
+   "imgBriefs": [
+    "一盘龙井虾仁，虾仁玉白，茶叶点缀，清雅",
+    "鲜虾仁与龙井茶叶食材",
+    "虾仁在锅中滑炒变色",
+    "龙井虾仁出锅装盘"
+   ],
+   "stepImageCredits": [
+    "HaJunkiyada · CC BY-SA 4.0 · Wikimedia Commons",
+    "",
+    "meowbuild · CC0 1.0 · Openverse (wordpress/wordpress)",
+    "Zheng Zhou · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "lizhirou",
@@ -1357,15 +1657,27 @@
    "tips": "十字花刀是荔枝肉成型的关键；酱汁要浓，裹得住肉块才亮。",
    "mainImage": "recipes-real-v2/lizhirou/main.jpg",
    "stepImages": [
-    "recipes/lizhirou/step-1.jpg",
+    "recipes-real-v2/lizhirou/step-1.jpg",
     "",
-    "recipes/lizhirou/step-2.jpg",
-    "recipes/lizhirou/step-3.jpg"
+    "recipes-real-v2/lizhirou/step-3.jpg",
+    "recipes-real-v2/lizhirou/step-4.jpg"
    ],
    "sp": "lizhirou",
    "hidden": false,
    "mainImageCredit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Lychee_Pork_at_a_restaurant_in_Fuzhou_(20250127172026).jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Lychee_Pork_at_a_restaurant_in_Fuzhou_(20250127172026).jpg",
+   "imgBriefs": [
+    "一盘荔枝肉，肉块卷曲红亮形似荔枝，配土豆块",
+    "猪里脊与番茄酱土豆食材",
+    "肉块在油锅中炸卷成形",
+    "荔枝肉裹酱出锅特写"
+   ],
+   "stepImageCredits": [
+    "avlxyz · CC BY-SA 2.0 · Openverse/flickr",
+    "",
+    "HaJunkiyada · CC BY-SA 4.0 · Wikimedia Commons",
+    "Royal Shi · CC BY-SA 2.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "hailijian",
@@ -1408,15 +1720,27 @@
    "tips": "地瓜粉是海蛎煎的灵魂，粉浆别太稀；海蛎下锅别乱翻，定型了再动。",
    "mainImage": "recipes-real-v2/hailijian/main.jpg",
    "stepImages": [
-    "recipes/hailijian/step-1.jpg",
+    "recipes-real-v2/hailijian/step-1.jpg",
     "",
-    "recipes/hailijian/step-2.jpg",
-    "recipes/hailijian/step-3.jpg"
+    "recipes-real-v2/hailijian/step-3.jpg",
+    "recipes-real-v2/hailijian/step-4.jpg"
    ],
    "sp": "hailijian",
    "hidden": false,
    "mainImageCredit": "avlxyz · by-sa 2.0 · Openverse/flickr",
-   "mainImageSource": "https://www.flickr.com/photos/10559879@N00/3011561831"
+   "mainImageSource": "https://www.flickr.com/photos/10559879@N00/3011561831",
+   "imgBriefs": [
+    "一盘海蛎煎，金黄焦脆，配甜辣酱",
+    "鲜海蛎与鸡蛋地瓜粉食材",
+    "海蛎粉浆在锅中煎制",
+    "海蛎煎出锅切块特写"
+   ],
+   "stepImageCredits": [
+    "Studio Sarah Lou · CC BY 2.0 · Openverse/flickr",
+    "",
+    "水餃喵 · CC BY-SA 4.0 · Wikimedia Commons",
+    "istolethetv · CC BY 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "chouguiyu",
@@ -1460,15 +1784,27 @@
    "tips": "臭鳜鱼要先煎定型再烧，鱼肉成蒜瓣状才算到位；烧的时候别频繁翻动。",
    "mainImage": "recipes-real-v2/chouguiyu/main.jpg",
    "stepImages": [
-    "recipes/chouguiyu/step-1.jpg",
+    "recipes-real-v2/chouguiyu/step-1.jpg",
     "",
-    "recipes/chouguiyu/step-2.jpg",
-    "recipes/chouguiyu/step-3.jpg"
+    "recipes-real-v2/chouguiyu/step-3.jpg",
+    "recipes-real-v2/chouguiyu/step-4.jpg"
    ],
    "sp": "chouguiyu",
    "hidden": false,
    "mainImageCredit": "Zheng Zhou · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Fermented_mandarin_fish.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Fermented_mandarin_fish.jpg",
+   "imgBriefs": [
+    "一盘臭鳜鱼，鱼身完整，汤汁红亮，蒜瓣肉质",
+    "臭鳜鱼与五花肉丁干辣椒食材",
+    "鳜鱼在锅中煎制",
+    "臭鳜鱼烧制收汁装盘"
+   ],
+   "stepImageCredits": [
+    "Fumikas Sagisavas · CC0 · Wikimedia Commons",
+    "",
+    "Fangjun1997 · CC BY-SA 4.0 · Wikimedia Commons",
+    "Zheng Zhou · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "maodoufu",
@@ -1510,15 +1846,27 @@
    "tips": "毛豆腐要小火慢煎，煎出脆壳内里才嫩；菜籽油煎的最香。",
    "mainImage": "recipes-real-v2/maodoufu/main.jpg",
    "stepImages": [
-    "recipes/maodoufu/step-1.jpg",
+    "recipes-real-v2/maodoufu/step-1.jpg",
     "",
-    "recipes/maodoufu/step-2.jpg",
-    "recipes/maodoufu/step-3.jpg"
+    "",
+    "recipes-real-v2/maodoufu/step-4.jpg"
    ],
    "sp": "maodoufu",
    "hidden": false,
    "mainImageCredit": "Zheng Zhou · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Hairy_Tofu.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Hairy_Tofu.jpg",
+   "imgBriefs": [
+    "一盘煎毛豆腐，金黄脆壳，撒辣椒粉葱花",
+    "毛豆腐块与菜籽油食材",
+    "毛豆腐在锅中慢煎金黄",
+    "毛豆腐出锅装盘特写"
+   ],
+   "stepImageCredits": [
+    "EditQ · CC BY-SA 4.0 · Wikimedia Commons",
+    "",
+    "",
+    "thienzieyung · CC BY 2.0 · Openverse (flickr/flickr)"
+   ]
   },
   {
    "id": "guobaorou",
@@ -1561,15 +1909,27 @@
    "tips": "湿淀粉糊和复炸是锅包肉酥脆的双保险；糖醋汁熬到拉丝再下肉片。",
    "mainImage": "recipes-real-v2/guobaorou/main.jpg",
    "stepImages": [
-    "recipes/guobaorou/step-1.jpg",
+    "recipes-real-v2/guobaorou/step-1.jpg",
     "",
-    "recipes/guobaorou/step-2.jpg",
-    "recipes/guobaorou/step-3.jpg"
+    "recipes-real-v2/guobaorou/step-3.jpg",
+    "recipes-real-v2/guobaorou/step-4.jpg"
    ],
    "sp": "guobaorou",
    "hidden": false,
    "mainImageCredit": "UjuiUjuMandan · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E7%9C%9F%E9%94%85%E5%8C%85%E8%82%89.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E7%9C%9F%E9%94%85%E5%8C%85%E8%82%89.jpg",
+   "imgBriefs": [
+    "一盘锅包肉，肉片金黄酥脆，糖醋汁晶亮，姜丝点缀",
+    "猪里脊片与淀粉白糖白醋食材",
+    "肉片在油锅中复炸金黄",
+    "锅包肉裹汁出锅特写"
+   ],
+   "stepImageCredits": [
+    "Father.Jack from Coventry, UK · CC BY 2.0 · Wikimedia Commons",
+    "",
+    "shankar s. · CC BY 2.0 · Openverse/flickr",
+    "UjuiUjuMandan · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "disanxian",
@@ -1613,15 +1973,27 @@
    "tips": "茄子先腌挤水再炸，不吸油；三种食材分别炸好再合炒，火候才对。",
    "mainImage": "recipes-real-v2/disanxian/main.jpg",
    "stepImages": [
-    "recipes/disanxian/step-1.jpg",
+    "recipes-real-v2/disanxian/step-1.jpg",
     "",
-    "recipes/disanxian/step-2.jpg",
-    "recipes/disanxian/step-3.jpg"
+    "",
+    "recipes-real-v2/disanxian/step-4.jpg"
    ],
    "sp": "disanxian",
    "hidden": false,
    "mainImageCredit": "avlxyz · CC BY-SA 2.0 · Flickr (via Openverse)",
-   "mainImageSource": "https://www.flickr.com/photos/10559879@N00/2403232046"
+   "mainImageSource": "https://www.flickr.com/photos/10559879@N00/2403232046",
+   "imgBriefs": [
+    "一盘地三鲜，土豆金黄茄子油亮青椒翠绿，芡汁裹面",
+    "土豆茄子青椒食材",
+    "土豆块在油锅中炸制",
+    "地三鲜收汁出锅"
+   ],
+   "stepImageCredits": [
+    "smith_cl9 · CC BY-SA 2.0 · Openverse/flickr",
+    "",
+    "",
+    "kmnyman · CC BY 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "dapanji",
@@ -1666,15 +2038,27 @@
    "tips": "糖色炒到枣红不发苦是关键；土豆炖到面沙才入味，汤汁留着拌面。",
    "mainImage": "recipes-real-v2/dapanji/main.jpg",
    "stepImages": [
-    "recipes/dapanji/step-1.jpg",
     "",
-    "recipes/dapanji/step-2.jpg",
-    "recipes/dapanji/step-3.jpg"
+    "",
+    "recipes-real-v2/dapanji/step-3.jpg",
+    "recipes-real-v2/dapanji/step-4.jpg"
    ],
    "sp": "dapanji",
    "hidden": false,
    "mainImageCredit": "别管我是谁 · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E5%90%83%E8%A1%97%E5%A4%A7%E7%9B%98%E9%B8%A1.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E5%90%83%E8%A1%97%E5%A4%A7%E7%9B%98%E9%B8%A1.jpg",
+   "imgBriefs": [
+    "一大盘大盘鸡，鸡块土豆红亮，皮带面垫底",
+    "整鸡土豆青红椒食材",
+    "鸡块在锅中炒糖色炖煮",
+    "大盘鸡浇在皮带面上"
+   ],
+   "stepImageCredits": [
+    "",
+    "",
+    "stu_spivack · CC BY-SA 2.0 · Openverse/flickr",
+    "N509FZ · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "yangroupaomo",
@@ -1718,15 +2102,27 @@
    "tips": "馍要自己掰才有嚼劲；羊汤小火慢煮、勤撇沫，汤才清鲜不膻。",
    "mainImage": "recipes-real-v2/yangroupaomo/main.jpg",
    "stepImages": [
-    "recipes/yangroupaomo/step-1.jpg",
+    "recipes-real-v2/yangroupaomo/step-1.jpg",
     "",
-    "recipes/yangroupaomo/step-2.jpg",
-    "recipes/yangroupaomo/step-3.jpg"
+    "recipes-real-v2/yangroupaomo/step-3.jpg",
+    "recipes-real-v2/yangroupaomo/step-4.jpg"
    ],
    "sp": "yangroupaomo",
    "hidden": false,
    "mainImageCredit": "Gary Soup · by 2.0 · Openverse/flickr",
-   "mainImageSource": "https://www.flickr.com/photos/87117631@N00/2450228079"
+   "mainImageSource": "https://www.flickr.com/photos/87117631@N00/2450228079",
+   "imgBriefs": [
+    "一碗羊肉泡馍，馍块粉丝羊肉片，汤色清亮，配糖蒜",
+    "羊腿肉与死面饼粉丝食材",
+    "手掰馍块的特写",
+    "泡馍在羊汤中煮制盛出"
+   ],
+   "stepImageCredits": [
+    "dps · CC BY 2.0 · Openverse (flickr/flickr)",
+    "",
+    "PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
+    "N509FZ · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "hongshaorou",
@@ -1771,15 +2167,27 @@
    "tips": "糖色炒到枣红不发黑，火候过了会苦；收汁时不停翻动，肉块才亮。",
    "mainImage": "recipes-real-v2/hongshaorou/main.jpg",
    "stepImages": [
-    "recipes/hongshaorou/step-1.jpg",
+    "recipes-real-v2/hongshaorou/step-1.jpg",
     "",
-    "recipes/hongshaorou/step-2.jpg",
-    "recipes/hongshaorou/step-3.jpg"
+    "recipes-real-v2/hongshaorou/step-3.jpg",
+    "recipes-real-v2/hongshaorou/step-4.jpg"
    ],
    "sp": "hongshaorou",
    "hidden": false,
    "mainImageCredit": "Ruocaled · by 2.0 · Openverse/flickr",
-   "mainImageSource": "https://www.flickr.com/photos/54063325@N07/5982983729"
+   "mainImageSource": "https://www.flickr.com/photos/54063325@N07/5982983729",
+   "imgBriefs": [
+    "一盘红烧肉，肉块红亮方正，汤汁浓稠",
+    "五花肉块与冰糖八角食材",
+    "锅中炒糖色下肉块上色",
+    "红烧肉收汁装盘特写"
+   ],
+   "stepImageCredits": [
+    "Yam B Chhetri · CC0 · Openverse/wordpress",
+    "",
+    "CC BY-SA 4.0 · Wikimedia Commons",
+    "jjgod · CC BY-SA 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "yuxiangrousi",
@@ -1826,15 +2234,27 @@
    "tips": "鱼香靠泡椒和糖醋汁，没有鱼；碗汁先调好，下锅一气呵成。",
    "mainImage": "recipes-real-v2/yuxiangrousi/main.jpg",
    "stepImages": [
-    "recipes/yuxiangrousi/step-1.jpg",
+    "recipes-real-v2/yuxiangrousi/step-1.jpg",
     "",
-    "recipes/yuxiangrousi/step-2.jpg",
-    "recipes/yuxiangrousi/step-3.jpg"
+    "",
+    "recipes-real-v2/yuxiangrousi/step-4.jpg"
    ],
    "sp": "yuxiangrousi",
    "hidden": false,
    "mainImageCredit": "Liuxingy · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E5%B7%9D%E8%8F%9C%E9%B1%BC%E9%A6%99%E8%82%89%E4%B8%9D.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E5%B7%9D%E8%8F%9C%E9%B1%BC%E9%A6%99%E8%82%89%E4%B8%9D.jpg",
+   "imgBriefs": [
+    "一盘鱼香肉丝，肉丝红亮，木耳胡萝卜丝配色",
+    "里脊肉丝与木耳泡椒食材",
+    "锅中泡椒炒出红油",
+    "鱼香肉丝收汁出锅"
+   ],
+   "stepImageCredits": [
+    "Merelymel13 · CC BY-SA 2.0 · Openverse/flickr",
+    "",
+    "",
+    "Liuxingy · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "pahuanggua",
@@ -1879,15 +2299,27 @@
    "tips": "黄瓜拍裂比切块入味；腌出的水倒掉，拌出来才脆爽不水。",
    "mainImage": "recipes-real-v2/pahuanggua/main.jpg",
    "stepImages": [
-    "recipes/pahuanggua/step-1.jpg",
+    "recipes-real-v2/pahuanggua/step-1.jpg",
     "",
-    "recipes/pahuanggua/step-2.jpg",
-    "recipes/pahuanggua/step-3.jpg"
+    "recipes-real-v2/pahuanggua/step-3.jpg",
+    "recipes-real-v2/pahuanggua/step-4.jpg"
    ],
    "sp": "pahuanggua",
    "hidden": false,
    "mainImageCredit": "Benoît Prieur · CC0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Pine_and_Crane_DTLA_-_smashed_cucumber_salad.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Pine_and_Crane_DTLA_-_smashed_cucumber_salad.jpg",
+   "imgBriefs": [
+    "一盘拍黄瓜，黄瓜块翠绿，蒜末红油点缀",
+    "黄瓜与蒜辣椒食材",
+    "刀面拍黄瓜的动作",
+    "拍黄瓜拌匀装盘"
+   ],
+   "stepImageCredits": [
+    "Nikodem Nijaki · CC BY-SA 3.0 · Wikimedia Commons",
+    "",
+    "Yunseul1118 · CC BY-SA 4.0 · Wikimedia Commons",
+    "Benoît Prieur · CC0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "liangbanmuer",
@@ -1932,15 +2364,27 @@
    "tips": "木耳泡发别超 4 小时，焯水杀菌；过凉水是爽脆的关键。",
    "mainImage": "recipes-real-v2/liangbanmuer/main.jpg",
    "stepImages": [
-    "recipes/liangbanmuer/step-1.jpg",
+    "recipes-real-v2/liangbanmuer/step-1.jpg",
     "",
-    "recipes/liangbanmuer/step-2.jpg",
-    "recipes/liangbanmuer/step-3.jpg"
+    "recipes-real-v2/liangbanmuer/step-3.jpg",
+    "recipes-real-v2/liangbanmuer/step-4.jpg"
    ],
    "sp": "liangbanmuer",
    "hidden": false,
    "mainImageCredit": "T.Tseng · CC BY 2.0 · Flickr (via Openverse)",
-   "mainImageSource": "https://www.flickr.com/photos/68147320@N02/14771617432"
+   "mainImageSource": "https://www.flickr.com/photos/68147320@N02/14771617432",
+   "imgBriefs": [
+    "一盘凉拌木耳，木耳乌亮，洋葱香菜点缀",
+    "干木耳与洋葱香菜食材",
+    "木耳在开水中焯制",
+    "凉拌木耳拌匀装盘"
+   ],
+   "stepImageCredits": [
+    "François Nguyen · CC BY 2.0 · Wikimedia Commons",
+    "",
+    "HungryHuy · CC BY 2.0 · Wikimedia Commons",
+    "T.Tseng · CC BY 2.0 · Openverse (flickr/flickr)"
+   ]
   },
   {
    "id": "dongguapaigu",
@@ -1984,15 +2428,27 @@
    "tips": "冬瓜最后下，炖到透明就关火；排骨汤撇净浮沫汤才清。",
    "mainImage": "recipes-real-v2/dongguapaigu/main.jpg",
    "stepImages": [
-    "recipes/dongguapaigu/step-1.jpg",
     "",
-    "recipes/dongguapaigu/step-2.jpg",
-    "recipes/dongguapaigu/step-3.jpg"
+    "",
+    "recipes-real-v2/dongguapaigu/step-3.jpg",
+    "recipes-real-v2/dongguapaigu/step-4.jpg"
    ],
    "sp": "dongguapaigu",
    "hidden": false,
    "mainImageCredit": "Suginami · CC0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E5%86%AC%E7%93%9C%E7%82%96%E6%8E%92%E9%AA%A8.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E5%86%AC%E7%93%9C%E7%82%96%E6%8E%92%E9%AA%A8.jpg",
+   "imgBriefs": [
+    "一碗冬瓜排骨汤，汤清，冬瓜透明排骨酥烂",
+    "排骨与冬瓜姜片食材",
+    "排骨在锅中小火炖煮",
+    "冬瓜排骨汤盛出特写"
+   ],
+   "stepImageCredits": [
+    "",
+    "",
+    "Suginami · CC0 · Wikimedia Commons",
+    "roland · CC0 · Openverse/flickr"
+   ]
   },
   {
    "id": "suanlatang",
@@ -2038,15 +2494,27 @@
    "tips": "酸辣汤的酸靠香醋、辣靠白胡椒粉，出锅前再补一次醋，酸香更足。",
    "mainImage": "recipes-real-v2/suanlatang/main.jpg",
    "stepImages": [
-    "recipes/suanlatang/step-1.jpg",
+    "recipes-real-v2/suanlatang/step-1.jpg",
     "",
-    "recipes/suanlatang/step-2.jpg",
-    "recipes/suanlatang/step-3.jpg"
+    "",
+    "recipes-real-v2/suanlatang/step-4.jpg"
    ],
    "sp": "suanlatang",
    "hidden": false,
    "mainImageCredit": "avlxyz · by-sa 2.0 · Openverse/flickr",
-   "mainImageSource": "https://www.flickr.com/photos/10559879@N00/2037625332"
+   "mainImageSource": "https://www.flickr.com/photos/10559879@N00/2037625332",
+   "imgBriefs": [
+    "一碗酸辣汤，汤汁微稠，豆腐丝木耳丝蛋花",
+    "豆腐木耳胡萝卜鸡蛋食材",
+    "汤锅中食材煮制",
+    "酸辣汤勾芡淋蛋花"
+   ],
+   "stepImageCredits": [
+    "yashima · CC BY-SA 2.0 · Openverse/flickr",
+    "",
+    "",
+    "jules:stonesoup · CC BY 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "yangzhou",
@@ -2091,15 +2559,27 @@
    "tips": "隔夜饭水分少，炒出来才粒粒分明；米饭下锅先压散再翻炒。",
    "mainImage": "recipes-real-v2/yangzhou/main.jpg",
    "stepImages": [
-    "recipes/yangzhou/step-1.jpg",
     "",
-    "recipes/yangzhou/step-2.jpg",
-    "recipes/yangzhou/step-3.jpg"
+    "",
+    "",
+    "recipes-real-v2/yangzhou/step-4.jpg"
    ],
    "sp": "yangzhou",
    "hidden": false,
    "mainImageCredit": "Ceeseven · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Yeung_Chow_Fried_Rice_in_Hong_Kong_Fast_Food_Shop.JPG"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Yeung_Chow_Fried_Rice_in_Hong_Kong_Fast_Food_Shop.JPG",
+   "imgBriefs": [
+    "一盘扬州炒饭，米饭金黄粒粒分明，虾仁火腿青豆配色",
+    "米饭与虾仁火腿青豆食材",
+    "锅中大火翻炒米饭",
+    "扬州炒饭出锅装盘"
+   ],
+   "stepImageCredits": [
+    "",
+    "",
+    "",
+    "Aritri88 · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "baozaifan",
@@ -2144,15 +2624,27 @@
    "tips": "锅边淋油是锅巴香脆的秘密；全程小火，闻到焦香就是锅巴成了。",
    "mainImage": "recipes-real-v2/baozaifan/main.jpg",
    "stepImages": [
-    "recipes/baozaifan/step-1.jpg",
+    "recipes-real-v2/baozaifan/step-1.jpg",
     "",
-    "recipes/baozaifan/step-2.jpg",
-    "recipes/baozaifan/step-3.jpg"
+    "recipes-real-v2/baozaifan/step-3.jpg",
+    "recipes-real-v2/baozaifan/step-4.jpg"
    ],
    "sp": "baozaifan",
    "hidden": false,
    "mainImageCredit": "N509FZ · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Cured_Meat_Claypot_Rice_at_The_Soup_Kitchen_(20200718171540).jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Cured_Meat_Claypot_Rice_at_The_Soup_Kitchen_(20200718171540).jpg",
+   "imgBriefs": [
+    "一锅煲仔饭，腊肠油亮，鸡蛋卧在饭上，锅巴金黄",
+    "大米与腊肠鸡蛋青菜食材",
+    "砂锅中米饭焖制码腊肠",
+    "煲仔饭淋豉油拌匀"
+   ],
+   "stepImageCredits": [
+    "Alpha from Melbourne, Australia · CC BY-SA 2.0 · Wikimedia Commons",
+    "",
+    "N509FZ · CC BY-SA 4.0 · Wikimedia Commons",
+    "bryan... from Taipei, Taiwan · CC BY-SA 2.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "jiaozi",
@@ -2197,15 +2689,27 @@
    "tips": "白菜挤干水馅才不水；姜葱水分次打入，肉馅才多汁。",
    "mainImage": "recipes-real-v2/jiaozi/main.jpg",
    "stepImages": [
-    "recipes/jiaozi/step-1.jpg",
+    "recipes-real-v2/jiaozi/step-1.jpg",
     "",
-    "recipes/jiaozi/step-2.jpg",
-    "recipes/jiaozi/step-3.jpg"
+    "recipes-real-v2/jiaozi/step-3.jpg",
+    "recipes-real-v2/jiaozi/step-4.jpg"
    ],
    "sp": "jiaozi",
    "hidden": false,
    "mainImageCredit": "Francesc Fort · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Jiaozi_de_carn_de_porc_i_col.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Jiaozi_de_carn_de_porc_i_col.jpg",
+   "imgBriefs": [
+    "一盘猪肉白菜饺子，饺子饱满，配醋碟",
+    "面粉与猪肉末白菜食材",
+    "手包饺子捏褶的特写",
+    "饺子在锅中煮制浮起"
+   ],
+   "stepImageCredits": [
+    "Andrea_Nguyen · CC BY 2.0 · Openverse/flickr",
+    "",
+    "joyosity · CC BY 2.0 · Openverse/flickr",
+    "Afrank99 · CC BY-SA 2.5 · Wikimedia Commons"
+   ]
   },
   {
    "id": "huntun",
@@ -2250,15 +2754,27 @@
    "tips": "馄饨馅要打上劲才弹；汤底先打在碗里，热汤一冲鲜味全出。",
    "mainImage": "recipes-real-v2/huntun/main.jpg",
    "stepImages": [
-    "recipes/huntun/step-1.jpg",
+    "recipes-real-v2/huntun/step-1.jpg",
     "",
-    "recipes/huntun/step-2.jpg",
-    "recipes/huntun/step-3.jpg"
+    "recipes-real-v2/huntun/step-3.jpg",
+    "recipes-real-v2/huntun/step-4.jpg"
    ],
    "sp": "huntun",
    "hidden": false,
    "mainImageCredit": "Gary Soup · CC BY 2.0 · Openverse/flickr",
-   "mainImageSource": "https://www.flickr.com/photos/87117631@N00/3416356150"
+   "mainImageSource": "https://www.flickr.com/photos/87117631@N00/3416356150",
+   "imgBriefs": [
+    "一碗三鲜馄饨，馄饨元宝形，紫菜虾皮汤底",
+    "馄饨皮与肉末虾仁食材",
+    "手包馄饨捏元宝形",
+    "馄饨煮好冲入汤碗"
+   ],
+   "stepImageCredits": [
+    "HungryHuy · CC BY 2.0 · Openverse/flickr",
+    "",
+    "Peat Bakke · CC BY 2.0 · Openverse/flickr",
+    "N509FZ · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "jidanbing",
@@ -2302,15 +2818,27 @@
    "tips": "饼鼓泡再灌蛋，蛋液才能灌进去；油酥抹匀，饼才起层。",
    "mainImage": "recipes-real-v2/jidanbing/main.jpg",
    "stepImages": [
-    "recipes/jidanbing/step-1.jpg",
+    "recipes-real-v2/jidanbing/step-1.jpg",
     "",
-    "recipes/jidanbing/step-2.jpg",
-    "recipes/jidanbing/step-3.jpg"
+    "recipes-real-v2/jidanbing/step-3.jpg",
+    "recipes-real-v2/jidanbing/step-4.jpg"
    ],
    "sp": "jidanbing",
    "hidden": false,
    "mainImageCredit": "WFan · CC BY-SA 3.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:201909_%E7%85%8E%E9%A5%BC%E6%9E%9C%E5%AD%90.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:201909_%E7%85%8E%E9%A5%BC%E6%9E%9C%E5%AD%90.jpg",
+   "imgBriefs": [
+    "一个鸡蛋灌饼，金黄起层，卷生菜刷酱",
+    "面粉与鸡蛋生菜食材",
+    "平底锅烙饼鼓起大泡",
+    "灌入蛋液的饼特写"
+   ],
+   "stepImageCredits": [
+    "T.K. Naliaka · CC BY-SA 4.0 · Wikimedia Commons",
+    "",
+    "Suginami · CC0 · Wikimedia Commons",
+    "Ewan Munro from London, UK · CC BY-SA 2.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "doufunao",
@@ -2354,15 +2882,27 @@
    "tips": "内酯豆腐蒸制最方便；卤汁勾芡要够稠，浇上去才挂得住。",
    "mainImage": "recipes-real-v2/doufunao/main.jpg",
    "stepImages": [
-    "recipes/doufunao/step-1.jpg",
+    "recipes-real-v2/doufunao/step-1.jpg",
     "",
-    "recipes/doufunao/step-2.jpg",
-    "recipes/doufunao/step-3.jpg"
+    "recipes-real-v2/doufunao/step-3.jpg",
+    "recipes-real-v2/doufunao/step-4.jpg"
    ],
    "sp": "doufunao",
    "hidden": false,
    "mainImageCredit": "Jpatokal · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Tofu_brains_doufunao.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Tofu_brains_doufunao.jpg",
+   "imgBriefs": [
+    "一碗豆腐脑，豆腐洁白嫩滑，卤汁浇面配韭菜花",
+    "内酯豆腐与木耳黄花菜食材",
+    "豆腐上锅蒸制",
+    "卤汁浇在豆腐脑上"
+   ],
+   "stepImageCredits": [
+    "avlxyz · CC BY-SA 2.0 · Openverse (flickr/flickr)",
+    "",
+    "anathea · CC BY 2.0 · Openverse (flickr/flickr)",
+    "shizhao · CC BY-SA 2.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "pidanzhou",
@@ -2407,15 +2947,27 @@
    "tips": "米先拌油盐腌，粥才绵滑；肉丝最后下，嫩而不柴。",
    "mainImage": "recipes-real-v2/pidanzhou/main.jpg",
    "stepImages": [
-    "recipes/pidanzhou/step-1.jpg",
+    "recipes-real-v2/pidanzhou/step-1.jpg",
     "",
-    "recipes/pidanzhou/step-2.jpg",
-    "recipes/pidanzhou/step-3.jpg"
+    "recipes-real-v2/pidanzhou/step-3.jpg",
+    "recipes-real-v2/pidanzhou/step-4.jpg"
    ],
    "sp": "pidanzhou",
    "hidden": false,
    "mainImageCredit": "Peachyeung316 · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:A_century_eggs_and_Pork_Congee_from_Chi_Kee_Congee_Shop.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:A_century_eggs_and_Pork_Congee_from_Chi_Kee_Congee_Shop.jpg",
+   "imgBriefs": [
+    "一碗皮蛋瘦肉粥，粥体绵白，皮蛋肉丝生菜点缀",
+    "大米与皮蛋瘦肉食材",
+    "砂锅中粥熬制开花",
+    "皮蛋瘦肉粥盛出特写"
+   ],
+   "stepImageCredits": [
+    "VinhNguyen.1257 · CC BY-SA 4.0 · Wikimedia Commons",
+    "",
+    "Vian Chen · CC BY 4.0 · Wikimedia Commons",
+    "Pokman817 · CC BY-SA 3.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "congyoubing",
@@ -2457,15 +3009,27 @@
    "tips": "半烫面加醒面，饼软而不硬；出锅拍松是葱油饼起层的诀窍。",
    "mainImage": "recipes-real-v2/congyoubing/main.jpg",
    "stepImages": [
-    "recipes/congyoubing/step-1.jpg",
+    "recipes-real-v2/congyoubing/step-1.jpg",
     "",
-    "recipes/congyoubing/step-2.jpg",
-    "recipes/congyoubing/step-3.jpg"
+    "recipes-real-v2/congyoubing/step-3.jpg",
+    "recipes-real-v2/congyoubing/step-4.jpg"
    ],
    "sp": "congyoubing",
    "hidden": false,
    "mainImageCredit": "Joy · CC BY 2.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Cong_zhua_bing.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Cong_zhua_bing.jpg",
+   "imgBriefs": [
+    "一张葱油饼，金黄酥脆，葱花分布均匀，撕开有层次",
+    "面粉与小葱食材",
+    "面团擀开抹油撒葱花卷起",
+    "葱油饼在锅中烙制金黄"
+   ],
+   "stepImageCredits": [
+    "grongar · CC BY 2.0 · Openverse/flickr",
+    "",
+    "Infrogmation · CC BY 2.0 · Openverse/flickr",
+    "T.Tseng · CC BY 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "shuangpinai",
@@ -2506,15 +3070,27 @@
    "tips": "全脂牛奶奶皮才厚；蒸的时候盖膜，水汽不会冲坏奶皮。",
    "mainImage": "recipes-real-v2/shuangpinai/main.jpg",
    "stepImages": [
-    "recipes/shuangpinai/step-1.jpg",
+    "recipes-real-v2/shuangpinai/step-1.jpg",
     "",
-    "recipes/shuangpinai/step-2.jpg",
-    "recipes/shuangpinai/step-3.jpg"
+    "",
+    "recipes-real-v2/shuangpinai/step-4.jpg"
    ],
    "sp": "shuangpinai",
    "hidden": false,
    "mainImageCredit": "钉钉 · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Double_skin_milk_1.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Double_skin_milk_1.jpg",
+   "imgBriefs": [
+    "一碗双皮奶，奶皮完整洁白，配红豆",
+    "全脂牛奶与鸡蛋红豆食材",
+    "牛奶结皮挑开倒入蛋奶液",
+    "双皮奶蒸好冷藏特写"
+   ],
+   "stepImageCredits": [
+    "Famartin · CC BY-SA 4.0 · Wikimedia Commons",
+    "",
+    "",
+    "ZhengZhou · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "suanmeitang",
@@ -2558,15 +3134,27 @@
    "tips": "先泡后熬味道才足；桂花最后撒，香气不散。冰镇后风味最佳。",
    "mainImage": "recipes-real-v2/suanmeitang/main.jpg",
    "stepImages": [
-    "recipes/suanmeitang/step-1.jpg",
+    "recipes-real-v2/suanmeitang/step-1.jpg",
     "",
-    "recipes/suanmeitang/step-2.jpg",
-    "recipes/suanmeitang/step-3.jpg"
+    "recipes-real-v2/suanmeitang/step-3.jpg",
+    "recipes-real-v2/suanmeitang/step-4.jpg"
    ],
    "sp": "suanmeitang",
    "hidden": false,
    "mainImageCredit": "Fumikas Sagisavas · CC0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Freshippo_rose_and_sour_plum_soup_(1).jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Freshippo_rose_and_sour_plum_soup_(1).jpg",
+   "imgBriefs": [
+    "一杯酸梅汤，汤色红亮，冰块桂花点缀",
+    "乌梅山楂甘草等食材",
+    "锅中酸梅汤熬制",
+    "酸梅汤倒入杯中加冰"
+   ],
+   "stepImageCredits": [
+    "Fumikas Sagisavas · CC0 · Wikimedia Commons",
+    "",
+    "1lenore · CC BY 2.0 · Openverse (flickr/flickr)",
+    "Fumikas Sagisavas · CC0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "youpolazi",
@@ -2610,15 +3198,27 @@
    "tips": "油分三次泼：第一次出辣、第二次出香、第三次出色；油温太高辣椒会糊发苦。",
    "mainImage": "recipes-real-v2/youpolazi/main.jpg",
    "stepImages": [
-    "recipes/youpolazi/step-1.jpg",
+    "recipes-real-v2/youpolazi/step-1.jpg",
     "",
-    "recipes/youpolazi/step-2.jpg",
-    "recipes/youpolazi/step-3.jpg"
+    "recipes-real-v2/youpolazi/step-3.jpg",
+    "recipes-real-v2/youpolazi/step-4.jpg"
    ],
    "sp": "youpolazi",
    "hidden": false,
    "mainImageCredit": "Alpha · CC BY-SA 2.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Chilioil.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Chilioil.jpg",
+   "imgBriefs": [
+    "一碗油泼辣子，红油亮泽，辣椒芝麻沉底",
+    "辣椒面与菜籽油香料食材",
+    "热油浇入辣椒面滋啦冒泡",
+    "油泼辣子装罐特写"
+   ],
+   "stepImageCredits": [
+    "Bigul Malayi · CC0 · Openverse/wordpress",
+    "",
+    "Liuxingy · CC BY-SA 4.0 · Openverse/wikimedia",
+    "Liuxingy · CC BY-SA 4.0 · Openverse/wikimedia"
+   ]
   },
   {
    "id": "suanrongjiang",
@@ -2661,15 +3261,27 @@
    "tips": "一半炸一半生，是蒜蓉酱香而不冲的秘诀；蒜蓉冲水去苦味。",
    "mainImage": "recipes-real-v2/suanrongjiang/main.jpg",
    "stepImages": [
-    "recipes/suanrongjiang/step-1.jpg",
+    "recipes-real-v2/suanrongjiang/step-1.jpg",
     "",
-    "recipes/suanrongjiang/step-2.jpg",
-    "recipes/suanrongjiang/step-3.jpg"
+    "",
+    ""
    ],
    "sp": "suanrongjiang",
    "hidden": false,
    "mainImageCredit": "Miansari66 · CC0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Toum_(Lebanese_Garlic_Sauce).JPG"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Toum_(Lebanese_Garlic_Sauce).JPG",
+   "imgBriefs": [
+    "一小碗蒜蓉酱，金黄蒜蓉油亮",
+    "大蒜与小米辣食材",
+    "蒜蓉在油锅中炸金黄",
+    "蒜蓉酱装瓶特写"
+   ],
+   "stepImageCredits": [
+    "grongar · CC BY 2.0 · Openverse/flickr",
+    "",
+    "",
+    ""
+   ]
   },
   {
    "id": "fanqiechaodan",
@@ -2717,16 +3329,29 @@
    "tips": "鸡蛋加一勺温水更蓬松；番茄选熟透发软的，出汁多、味道浓，不用额外加水。",
    "mainImage": "recipes-real-v2/fanqiechaodan/main.jpg",
    "stepImages": [
-    "asset:step-tomato-1",
-    "asset:step-tomato-2",
-    "asset:step-tomato-3",
-    "asset:step-tomato-4",
-    "asset:step-tomato-5"
+    "",
+    "recipes-real-v2/fanqiechaodan/step-2.jpg",
+    "recipes-real-v2/fanqiechaodan/step-3.jpg",
+    "recipes-real-v2/fanqiechaodan/step-4.jpg",
+    "recipes-real-v2/fanqiechaodan/step-5.jpg"
    ],
    "sp": "tomato",
    "hidden": false,
    "mainImageCredit": "Huangdan2060 · CC BY 3.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_stir-fried_tomato_with_eggs.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Hunan_cuisine,_stir-fried_tomato_with_eggs.jpg",
+   "imgBriefs": [
+    "asset:tomato",
+    "",
+    "",
+    ""
+   ],
+   "stepImageCredits": [
+    "",
+    "Ramesh NG · CC BY-SA 2.0 · Wikimedia Commons",
+    "bjacobdawson · CC BY-SA 2.0 · Openverse/flickr",
+    "Dnor · Public domain · Wikimedia Commons",
+    "Mx. Granger · CC0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "qingjiaorousi",
@@ -2775,16 +3400,29 @@
    "tips": "肉丝顺着纹理切更嫩；全程大火快炒，锅气足。怕辣可选不辣的薄皮青椒。",
    "mainImage": "recipes-real-v2/qingjiaorousi/main.jpg",
    "stepImages": [
-    "asset:step-pork-1",
-    "asset:step-pork-2",
-    "asset:step-pork-3",
-    "asset:step-pork-4",
-    "asset:step-pork-5"
+    "recipes-real-v2/qingjiaorousi/step-1.jpg",
+    "recipes-real-v2/qingjiaorousi/step-2.jpg",
+    "",
+    "recipes-real-v2/qingjiaorousi/step-4.jpg",
+    "recipes-real-v2/qingjiaorousi/step-5.jpg"
    ],
    "sp": "pork",
    "hidden": false,
    "mainImageCredit": "pelican from Tokyo, Japan · CC BY-SA 2.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Chinjao_Rosu_(%E9%9D%92%E6%A4%92%E8%82%89%E7%B5%B2)_(6805698268).jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Chinjao_Rosu_(%E9%9D%92%E6%A4%92%E8%82%89%E7%B5%B2)_(6805698268).jpg",
+   "imgBriefs": [
+    "asset:pork",
+    "",
+    "",
+    ""
+   ],
+   "stepImageCredits": [
+    "skyseeker · CC BY 2.0 · Openverse (flickr/flickr)",
+    "Shixart1985 · CC BY 2.0 · Wikimedia Commons",
+    "",
+    "wbaiv · CC BY-SA 2.0 · Openverse (flickr/flickr)",
+    "Bakkai撮影 · CC BY-SA 3.0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "keleji",
@@ -2833,16 +3471,29 @@
    "tips": "收汁时人别走开，可乐含糖容易糊；喜欢颜色深一点，老抽可以加到 1 勺。",
    "mainImage": "recipes-real-v2/keleji/main.jpg",
    "stepImages": [
-    "asset:step-wings-1",
-    "asset:step-wings-2",
-    "asset:step-wings-3",
-    "asset:step-wings-4",
-    "asset:step-wings-5"
+    "recipes-real-v2/keleji/step-1.jpg",
+    "recipes-real-v2/keleji/step-2.jpg",
+    "recipes-real-v2/keleji/step-3.jpg",
+    "recipes-real-v2/keleji/step-4.jpg",
+    "recipes-real-v2/keleji/step-5.jpg"
    ],
    "sp": "wings",
    "hidden": false,
    "mainImageCredit": "Wuzhiya · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E5%8F%AF%E4%B9%90%E9%B8%A1%E7%BF%85.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:%E5%8F%AF%E4%B9%90%E9%B8%A1%E7%BF%85.jpg",
+   "imgBriefs": [
+    "asset:wings",
+    "",
+    "",
+    ""
+   ],
+   "stepImageCredits": [
+    "Judgefloro · CC0 · Wikimedia Commons",
+    "Jnjungei (Joshua Njung'ei Ngugi) · CC BY-SA 4.0 · Wikimedia Commons",
+    "Rex Roof · CC BY 2.0 · Openverse/flickr",
+    "ginnerobot · CC BY-SA 2.0 · Openverse/flickr",
+    "Suginami · CC0 · Wikimedia Commons"
+   ]
   },
   {
    "id": "mapodoufu",
@@ -2891,16 +3542,29 @@
    "tips": "花椒粉出锅再撒香气最足；吃得更麻可以用花椒粒小火炸油后捞出，麻味更冲。",
    "mainImage": "recipes-real-v2/mapodoufu/main.jpg",
    "stepImages": [
-    "asset:step-tofu-1",
-    "asset:step-tofu-2",
-    "asset:step-tofu-3",
-    "asset:step-tofu-4",
-    "asset:step-tofu-5"
+    "",
+    "recipes-real-v2/mapodoufu/step-2.jpg",
+    "recipes-real-v2/mapodoufu/step-3.jpg",
+    "recipes-real-v2/mapodoufu/step-4.jpg",
+    "recipes-real-v2/mapodoufu/step-5.jpg"
    ],
    "sp": "tofu",
    "hidden": false,
    "mainImageCredit": "Sichuanfoodlover · CC BY-SA 4.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Authentic_Mapo_Tofu.jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Authentic_Mapo_Tofu.jpg",
+   "imgBriefs": [
+    "asset:tofu",
+    "",
+    "",
+    ""
+   ],
+   "stepImageCredits": [
+    "",
+    "BobPetUK · CC BY 2.0 · Openverse/flickr",
+    "Badagnani · CC BY 3.0 · Wikimedia Commons",
+    "lumachrome · CC BY-SA 2.0 · Openverse/flickr",
+    "INABA Tomoaki · CC BY-SA 2.0 · Openverse/flickr"
+   ]
   },
   {
    "id": "suanlatudousi",
@@ -2948,16 +3612,29 @@
    "tips": "土豆丝尽量切匀，粗细不一会生熟不均；全程大火、时间短，是这道菜好吃的全部秘诀。",
    "mainImage": "recipes-real-v2/suanlatudousi/main.jpg",
    "stepImages": [
-    "asset:step-potato-1",
-    "asset:step-potato-2",
-    "asset:step-potato-3",
-    "asset:step-potato-4",
-    "asset:step-potato-5"
+    "recipes-real-v2/suanlatudousi/step-1.jpg",
+    "recipes-real-v2/suanlatudousi/step-2.jpg",
+    "",
+    "recipes-real-v2/suanlatudousi/step-4.jpg",
+    "recipes-real-v2/suanlatudousi/step-5.jpg"
    ],
    "sp": "potato",
    "hidden": false,
    "mainImageCredit": "Ewan Munro from London, UK · CC BY-SA 2.0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Taste_of_Beijing,_Soho,_London_(4363975792).jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Taste_of_Beijing,_Soho,_London_(4363975792).jpg",
+   "imgBriefs": [
+    "asset:potato",
+    "",
+    "",
+    ""
+   ],
+   "stepImageCredits": [
+    "Missvain · CC BY 4.0 · Wikimedia Commons",
+    "LeeHuam ROAHMM · CC0 · Wikimedia Commons",
+    "",
+    "D11xzj · CC BY 2.0 · Openverse/flickr",
+    "豬神君 · CC0 · Openverse/flickr"
+   ]
   },
   {
    "id": "zicaitang",
@@ -3005,16 +3682,29 @@
    "tips": "蛋花成形靠关火后的余温；紫菜不用久煮，烫一下就出鲜味，煮久了发暗发腥。",
    "mainImage": "recipes-real-v2/zicaitang/main.jpg",
    "stepImages": [
-    "asset:step-soup-1",
-    "asset:step-soup-2",
-    "asset:step-soup-3",
-    "asset:step-soup-4",
-    "asset:step-soup-5"
+    "recipes-real-v2/zicaitang/step-1.jpg",
+    "recipes-real-v2/zicaitang/step-2.jpg",
+    "recipes-real-v2/zicaitang/step-3.jpg",
+    "recipes-real-v2/zicaitang/step-4.jpg",
+    "recipes-real-v2/zicaitang/step-5.jpg"
    ],
    "sp": "soup",
    "hidden": false,
    "mainImageCredit": "Index Librorum Permissorum · CC0 · Wikimedia Commons",
-   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Clear_Soup_2018-04-02_(1).jpg"
+   "mainImageSource": "https://commons.wikimedia.org/wiki/File:Clear_Soup_2018-04-02_(1).jpg",
+   "imgBriefs": [
+    "asset:soup",
+    "",
+    "",
+    ""
+   ],
+   "stepImageCredits": [
+    "Peat Bakke · CC BY 2.0 · Openverse (flickr/flickr)",
+    "Famartin · CC BY-SA 4.0 · Wikimedia Commons",
+    "Wonderlane · CC BY 2.0 · Openverse (flickr/flickr)",
+    "Jeremy Keith from Brighton & Hove, United Kingdom · CC BY 2.0 · Wikimedia Commons",
+    "NeoBatfreak · CC BY-SA 4.0 · Wikimedia Commons"
+   ]
   }
  ]
 }
