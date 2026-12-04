@@ -5,7 +5,10 @@
   "linkTarget": "none",
   "linkText": "",
   "title": "测试",
-  "updatedAt": "2026-12-04T11:00:00.135276",
   "displayMode": "popup",
+  "createdAt": "2026-12-04T11:00:00.135276",
+  "updatedAt": "2026-12-04T11:00:00.135276",
+  "withdrawnAt": "",
+  "status": "active",
   "history": []
 }
