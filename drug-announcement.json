@@ -1,15 +1,15 @@
 {
-  "body": "哦哦哦哦",
-  "enabled": false,
-  "id": "2026-12-04-01",
+  "body": "仅仅只是展示为主",
+  "enabled": true,
+  "id": "2026-12-05-01",
   "linkTarget": "none",
   "linkText": "",
-  "title": "测试",
+  "title": "APP所有原研药",
   "displayMode": "popup",
-  "createdAt": "2026-12-04T11:00:00.135276",
-  "updatedAt": "2026-12-05T01:16:42.284768",
-  "withdrawnAt": "2026-12-05T01:16:42.284768",
-  "status": "withdrawn",
+  "createdAt": "2026-12-05T01:19:05.760223",
+  "updatedAt": "2026-12-05T01:19:05.760223",
+  "withdrawnAt": "",
+  "status": "active",
   "history": [
     {
       "enabled": false,
@@ -20,7 +20,7 @@
       "linkTarget": "none",
       "displayMode": "popup",
       "createdAt": "2026-12-04T11:00:00.135276",
-      "updatedAt": "2026-12-04T11:00:00.135276",
+      "updatedAt": "2026-12-05T01:16:42.284768",
       "withdrawnAt": "2026-12-05T01:16:42.284768",
       "status": "withdrawn"
     }
