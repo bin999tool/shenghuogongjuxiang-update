@@ -1,14 +1,28 @@
 {
-  "enabled": true,
-  "id": "2026-12-04-02",
+  "enabled": false,
+  "id": "2026-12-04-01",
   "title": "111",
   "body": "555666",
   "linkText": "",
   "linkTarget": "none",
   "displayMode": "center",
-  "createdAt": "2026-12-04T08:48:39.584411",
-  "updatedAt": "2026-12-04T08:48:39.584411",
-  "withdrawnAt": "",
-  "status": "active",
-  "history": []
+  "createdAt": "2026-12-04T08:40:30.055630",
+  "updatedAt": "2026-12-04T19:37:14.540145",
+  "withdrawnAt": "2026-12-04T19:37:14.540145",
+  "status": "withdrawn",
+  "history": [
+    {
+      "enabled": false,
+      "id": "2026-12-04-02",
+      "title": "111",
+      "body": "555666",
+      "linkText": "",
+      "linkTarget": "none",
+      "displayMode": "center",
+      "createdAt": "2026-12-04T08:48:39.584411",
+      "updatedAt": "2026-12-04T08:48:39.584411",
+      "withdrawnAt": "2026-12-04T19:37:14.540145",
+      "status": "withdrawn"
+    }
+  ]
 }
