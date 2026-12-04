@@ -1,7 +1,8 @@
 {
   "apkMirrors": [
-    "https://muse.ai/files/1491998767324576/1518391336816662/i6si3nlaamlw1k62h89063ia/app-guan-li-tai-android-release-v3.12.apk",
-    "https://muse.ai/files/1491998767324576/2189638305248886/5ppme1akfpktomnpymgatxc4/app-guan-li-tai-android-release-v3.11.apk"
+    "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/admin-v1.1.12/app-guan-li-tai-android-release-v3.12.apk",
+    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/admin-v1.1.12/app-guan-li-tai-android-release-v3.12.apk",
+    "https://muse.ai/files/1491998767324576/1518391336816662/i6si3nlaamlw1k62h89063ia/app-guan-li-tai-android-release-v3.12.apk"
   ],
   "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=4iiabk",
   "app": "admin",
