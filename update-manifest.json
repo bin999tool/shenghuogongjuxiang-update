@@ -1,12 +1,12 @@
 {
   "app": "shenghuogongjuxiang",
-  "versionCode": 18,
-  "versionName": "1.4.11",
-  "apkUrl": "https://muse.ai/files/1491998767324576/1785915435847657/tpdu4240y6992do5c84w3dut/sheng-huo-gong-ju-xiang-android-release-v10.8.apk",
+  "versionCode": 19,
+  "versionName": "1.4.12",
+  "apkUrl": "https://muse.ai/files/1491998767324576/1182770227737481/sgn1p2uda6s8m46ey59849at/sheng-huo-gong-ju-xiang-android-release-v10.9.apk",
   "apkMirrors": [
-    "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/toolbox-v1.4.11/sheng-huo-gong-ju-xiang-android-release-v10.8.apk",
-    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/toolbox-v1.4.11/sheng-huo-gong-ju-xiang-android-release-v10.8.apk",
-    "https://muse.ai/files/1491998767324576/1785915435847657/tpdu4240y6992do5c84w3dut/sheng-huo-gong-ju-xiang-android-release-v10.8.apk"
+    "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/toolbox-v1.4.12/sheng-huo-gong-ju-xiang-android-release-v10.9.apk",
+    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/toolbox-v1.4.12/sheng-huo-gong-ju-xiang-android-release-v10.9.apk",
+    "https://muse.ai/files/1491998767324576/1182770227737481/sgn1p2uda6s8m46ey59849at/sheng-huo-gong-ju-xiang-android-release-v10.9.apk"
   ],
   "manifestFileUrl": "https://muse.ai/files/1491998767324576/2425122851647259/lffn7zusvfaxyz5wgyncbk68/update-manifest.json",
   "notes": "修复已知问题。",
@@ -277,5 +277,5 @@
       }
     }
   },
-  "apkSha256": "686846b943ad21dbcd121b38fae7fe33ee2c462b5fe278b412691872283ffac2"
+  "apkSha256": "295da62c10630c42afe05059978309e357ff5a3a691ff4434688c5ded95e3826"
 }
