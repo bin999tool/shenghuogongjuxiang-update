@@ -5,8 +5,7 @@
   "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=z6mhjc",
   "apkMirrors": [
     "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/toolbox-v1.4.12/sheng-huo-gong-ju-xiang-android-release-v10.9.apk",
-    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/toolbox-v1.4.12/sheng-huo-gong-ju-xiang-android-release-v10.9.apk",
-    "https://muse.ai/files/1491998767324576/1182770227737481/sgn1p2uda6s8m46ey59849at/sheng-huo-gong-ju-xiang-android-release-v10.9.apk"
+    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/toolbox-v1.4.12/sheng-huo-gong-ju-xiang-android-release-v10.9.apk"
   ],
   "manifestFileUrl": "https://muse.ai/files/1491998767324576/2425122851647259/lffn7zusvfaxyz5wgyncbk68/update-manifest.json",
   "notes": "修复已知问题。",
