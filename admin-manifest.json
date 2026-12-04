@@ -3,10 +3,7 @@
   "versionCode": 18,
   "versionName": "1.1.15",
   "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=yg5zpe",
-  "apkMirrors": [
-    "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/admin-v1.1.15/app-guan-li-tai-android-release-v3.15.apk",
-    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/admin-v1.1.15/app-guan-li-tai-android-release-v3.15.apk"
-  ],
+  "apkMirrors": [],
   "notes": "修复已知问题。",
   "updatedAt": "2026-12-04",
   "apkSha256": "57f426eb4ffa8c09c25e5e455ef2b6c2acc0aaedc59ee01ec39a056d28defc69"
