@@ -1,9 +1,10 @@
 {
   "app": "shenghuogongjuxiang",
-  "versionCode": 15,
-  "versionName": "1.4.8",
-  "apkUrl": "https://muse.ai/files/1491998767324576/1048292291622536/q1wp6atkv25sjkyi44v2ajtw/sheng-huo-gong-ju-xiang-android-release-v10.5.apk",
+  "versionCode": 16,
+  "versionName": "1.4.9",
+  "apkUrl": "https://muse.ai/files/1491998767324576/1867869161121314/omo2h1url288bx8apbdypxd1/sheng-huo-gong-ju-xiang-android-release-v10.6.apk",
   "apkMirrors": [
+    "https://muse.ai/files/1491998767324576/1048292291622536/q1wp6atkv25sjkyi44v2ajtw/sheng-huo-gong-ju-xiang-android-release-v10.5.apk",
     "https://muse.ai/files/1491998767324576/1465468541773753/hqhhoh44rbxga1gadxpwxm7j/sheng-huo-gong-ju-xiang-android-release-v10.4.apk",
     "https://muse.ai/files/1491998767324576/1788842085552767/g1t0mp8rkjz8yza0a9dx0aug/sheng-huo-gong-ju-xiang-android-release-v10.3.apk",
     "https://muse.ai/files/1491998767324576/1559863662633862/kvlz0rgdgotya0v92wlacuy2/sheng-huo-gong-ju-xiang-android-release-v10.2.apk"
