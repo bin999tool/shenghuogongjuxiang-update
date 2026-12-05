@@ -11,7 +11,8 @@ var API = "https://api.github.com";
 var NODES = [
   "https://gcore.jsdelivr.net/gh/" + OWNER + "/" + REPO + "@main/" + DATA_PATH,
   "https://testingcf.jsdelivr.net/gh/" + OWNER + "/" + REPO + "@main/" + DATA_PATH,
-  "https://cdn.jsdelivr.net/gh/" + OWNER + "/" + REPO + "@main/" + DATA_PATH
+  "https://cdn.jsdelivr.net/gh/" + OWNER + "/" + REPO + "@main/" + DATA_PATH,
+  "https://raw.githubusercontent.com/" + OWNER + "/" + REPO + "/main/" + DATA_PATH
 ];
 var SPLASH_DEFAULT = "https://gcore.jsdelivr.net/gh/" + OWNER + "/" + REPO + "@main/assets/tv-splash/splash-mountain.jpg";
 var PRESETS = [
@@ -344,8 +345,9 @@ function renderGroups() {
       markDirty(); renderAll();
     });
   });
-  $("batchGroup").innerHTML = groupOptions("custom");
-  $("edGroup").innerHTML = groupOptions($("edGroup").value || "custom");
+  var defG = S.data.groups.some(function (g) { return g.id === "custom"; }) ? "custom" : (S.data.groups.some(function (g) { return g.id === "other"; }) ? "other" : (S.data.groups[0] || {}).id);
+  $("batchGroup").innerHTML = groupOptions(defG);
+  $("edGroup").innerHTML = groupOptions($("edGroup").value || defG);
 }
 function moveGroup(idx, dir) {
   var j = idx + dir;
