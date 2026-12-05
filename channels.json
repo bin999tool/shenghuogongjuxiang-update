@@ -1,0 +1,783 @@
+{
+  "version": 1,
+  "epgUrls": [
+    "https://broadcastatlas.com/guide.xml.gz"
+  ],
+  "groups": [
+    {
+      "id": "cctv",
+      "name": "央视",
+      "sort": 1
+    },
+    {
+      "id": "weishi",
+      "name": "卫视",
+      "sort": 2
+    },
+    {
+      "id": "intl",
+      "name": "国际",
+      "sort": 3
+    },
+    {
+      "id": "custom",
+      "name": "自定义",
+      "sort": 4
+    }
+  ],
+  "channels": [
+    {
+      "id": "cgtn-en",
+      "name": "CGTN英语",
+      "groupId": "cctv",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cgtn-int.png",
+      "epgId": "CGTN.cn@SD",
+      "sort": 1,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "主线路",
+          "url": "https://news.cgtn.com/resource/live/english/cgtn-news.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cgtn-doc",
+      "name": "CGTN纪录",
+      "groupId": "cctv",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cgtn-documentary-int.png",
+      "epgId": "CGTNDocumentary.cn@SD",
+      "sort": 2,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cgtn-fr",
+      "name": "CGTN法语",
+      "groupId": "cctv",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cgtn-int.png",
+      "epgId": "CGTNFrench.cn@SD",
+      "sort": 3,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cgtn-es",
+      "name": "CGTN西班牙语",
+      "groupId": "cctv",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cgtn-int.png",
+      "epgId": "CGTNSpanish.cn@SD",
+      "sort": 4,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cgtn-ru",
+      "name": "CGTN俄语",
+      "groupId": "cctv",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cgtn-int.png",
+      "epgId": "CGTNRussian.cn@SD",
+      "sort": 5,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cgtn-ar",
+      "name": "CGTN阿拉伯语",
+      "groupId": "cctv",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cgtn-int.png",
+      "epgId": "CGTNArabic.cn@SD",
+      "sort": 6,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv1",
+      "name": "CCTV-1 综合",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV1.cn@SD",
+      "sort": 11,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv2",
+      "name": "CCTV-2 财经",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV2.cn@SD",
+      "sort": 12,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv3",
+      "name": "CCTV-3 综艺",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV3.cn@SD",
+      "sort": 13,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv4",
+      "name": "CCTV-4 中文国际",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV4.cn@SD",
+      "sort": 14,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv5",
+      "name": "CCTV-5 体育",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV5.cn@SD",
+      "sort": 15,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv5plus",
+      "name": "CCTV-5+ 体育赛事",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV5Plus.cn@SD",
+      "sort": 16,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv6",
+      "name": "CCTV-6 电影",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV6.cn@SD",
+      "sort": 17,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv7",
+      "name": "CCTV-7 国防军事",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV7.cn@SD",
+      "sort": 18,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv8",
+      "name": "CCTV-8 电视剧",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV8.cn@SD",
+      "sort": 19,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv9",
+      "name": "CCTV-9 纪录",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV9.cn@SD",
+      "sort": 20,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv10",
+      "name": "CCTV-10 科教",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV10.cn@SD",
+      "sort": 21,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv11",
+      "name": "CCTV-11 戏曲",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV11.cn@SD",
+      "sort": 22,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv12",
+      "name": "CCTV-12 社会与法",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV12.cn@SD",
+      "sort": 23,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv13",
+      "name": "CCTV-13 新闻",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV13.cn@SD",
+      "sort": 24,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv14",
+      "name": "CCTV-14 少儿",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV14.cn@SD",
+      "sort": 25,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv15",
+      "name": "CCTV-15 音乐",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV15.cn@SD",
+      "sort": 26,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv16",
+      "name": "CCTV-16 奥林匹克",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV16.cn@SD",
+      "sort": 27,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv17",
+      "name": "CCTV-17 农业农村",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV17.cn@HD",
+      "sort": 28,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "cctv4k",
+      "name": "CCTV-4K 超高清",
+      "groupId": "cctv",
+      "logo": "",
+      "epgId": "CCTV4K.cn@HD",
+      "sort": 29,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "beijing-tv",
+      "name": "北京卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "BeijingSatelliteTV.cn@SD",
+      "sort": 1,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "tianjin-tv",
+      "name": "天津卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "TianjinTV.cn@SD",
+      "sort": 2,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "hebei-tv",
+      "name": "河北卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "HebeiTV.cn@SD",
+      "sort": 3,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "shanxi-tv",
+      "name": "山西卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "ShanxiTV.cn@SD",
+      "sort": 4,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "neimenggu-tv",
+      "name": "内蒙古卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "NeiMonggolChineseTV.cn@SD",
+      "sort": 5,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "liaoning-tv",
+      "name": "辽宁卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "LiaoningTV.cn@SD",
+      "sort": 6,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "jilin-tv",
+      "name": "吉林卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "JilinTVStation.cn@SD",
+      "sort": 7,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "heilongjiang-tv",
+      "name": "黑龙江卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "HeilongjiangTV.cn@SD",
+      "sort": 8,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "dragon-tv",
+      "name": "东方卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "DragonTV.cn@SD",
+      "sort": 9,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "jiangsu-tv",
+      "name": "江苏卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "JiangsuSatelliteTV.cn@SD",
+      "sort": 10,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "zhejiang-tv",
+      "name": "浙江卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "ZhejiangSatelliteTV.cn@SD",
+      "sort": 11,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "anhui-tv",
+      "name": "安徽卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "AnhuiTV.cn@SD",
+      "sort": 12,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "southeast-tv",
+      "name": "东南卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "SoutheastTV.cn@SD",
+      "sort": 13,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "jiangxi-tv",
+      "name": "江西卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "JiangxiTV.cn@SD",
+      "sort": 14,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "shandong-tv",
+      "name": "山东卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "ShandongTV.cn@SD",
+      "sort": 15,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "henan-tv",
+      "name": "河南卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "HenanTVSatellite.cn@SD",
+      "sort": 16,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "hubei-tv",
+      "name": "湖北卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "HubeiSatelliteTV.cn@SD",
+      "sort": 17,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "hunan-tv",
+      "name": "湖南卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "HunanTV.cn@SD",
+      "sort": 18,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "guangdong-tv",
+      "name": "广东卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "GuangdongSatelliteTV.cn@SD",
+      "sort": 19,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "guangxi-tv",
+      "name": "广西卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "GuangxiTV.cn@SD",
+      "sort": 20,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "hainan-tv",
+      "name": "海南卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "HainanSatelliteTV.cn@SD",
+      "sort": 21,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "chongqing-tv",
+      "name": "重庆卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "ChongqingTV.cn@SD",
+      "sort": 22,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "sichuan-tv",
+      "name": "四川卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "SichuanTV1.cn@SD",
+      "sort": 23,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "guizhou-tv",
+      "name": "贵州卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "GuizhouTV.cn@SD",
+      "sort": 24,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "yunnan-tv",
+      "name": "云南卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "YunnanSatelliteTV.cn@SD",
+      "sort": 25,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "xizang-tv",
+      "name": "西藏卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "XizangTV.cn@SD",
+      "sort": 26,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "shaanxi-tv",
+      "name": "陕西卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "ShaanxiTV.cn@SD",
+      "sort": 27,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "gansu-tv",
+      "name": "甘肃卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "GansuTV.cn@SD",
+      "sort": 28,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "qinghai-tv",
+      "name": "青海卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "QinghaiTV.cn@SD",
+      "sort": 29,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "ningxia-tv",
+      "name": "宁夏卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "NingxiaSatelliteChannel.cn@SD",
+      "sort": 30,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "xinjiang-tv",
+      "name": "新疆卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "XinjiangTV.cn@SD",
+      "sort": 31,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "shenzhen-tv",
+      "name": "深圳卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "ShenzhenTV.cn@SD",
+      "sort": 32,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "xiamen-tv",
+      "name": "厦门卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "XiamenStarTVChina.cn@SD",
+      "sort": 33,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "yanbian-tv",
+      "name": "延边卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "YanbianTV1.cn@SD",
+      "sort": 34,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "bingtuan-tv",
+      "name": "兵团卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "BingtuanTV.cn@SD",
+      "sort": 35,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "sansha-tv",
+      "name": "三沙卫视",
+      "groupId": "weishi",
+      "logo": "",
+      "epgId": "SanshaTV.cn@SD",
+      "sort": 36,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "dw-en",
+      "name": "DW英语",
+      "groupId": "intl",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/dw-english-int.png",
+      "epgId": "DW.de@English",
+      "sort": 1,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "主线路",
+          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8"
+        },
+        {
+          "name": "流畅线路",
+          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream04/streamPlaylist.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "france24-en",
+      "name": "法国24英语",
+      "groupId": "intl",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-24-fr.png",
+      "epgId": "France24.fr@English",
+      "sort": 2,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "主线路",
+          "url": "https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "aljazeera-en",
+      "name": "半岛电视台英语",
+      "groupId": "intl",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/aljazeera-uk.png",
+      "epgId": "AlJazeera.qa@English",
+      "sort": 3,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "主线路",
+          "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"
+        },
+        {
+          "name": "流畅线路",
+          "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/02.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "bbc-news",
+      "name": "BBC新闻",
+      "groupId": "intl",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png",
+      "epgId": "BBCNews.uk@Europe",
+      "sort": 4,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "主线路",
+          "url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "trt-world",
+      "name": "TRT世界",
+      "groupId": "intl",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-world-tr.png",
+      "epgId": "TRTWorld.tr@SD",
+      "sort": 5,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "主线路",
+          "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "abc-news-au",
+      "name": "ABC新闻·澳",
+      "groupId": "intl",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/australia/abc-news-au.png",
+      "epgId": "ABCNews.au@Sydney",
+      "sort": 6,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "主线路",
+          "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "nasa-tv",
+      "name": "NASA电视",
+      "groupId": "intl",
+      "logo": "",
+      "epgId": "NASA.us@SD",
+      "sort": 11,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "euronews-en",
+      "name": "Euronews英语",
+      "groupId": "intl",
+      "logo": "",
+      "epgId": "EuronewsEnglish.fr@SD",
+      "sort": 12,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "nhk-world",
+      "name": "NHK World",
+      "groupId": "intl",
+      "logo": "",
+      "epgId": "NHKWorldJapan.jp@SD",
+      "sort": 13,
+      "hidden": false,
+      "lines": []
+    },
+    {
+      "id": "arirang-tv",
+      "name": "Arirang",
+      "groupId": "intl",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/arirang-int.png",
+      "epgId": "ArirangTV.kr@SD",
+      "sort": 14,
+      "hidden": false,
+      "lines": []
+    }
+  ]
+}
