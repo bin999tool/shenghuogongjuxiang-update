@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "splash": {
     "enabled": true,
     "imageUrl": "https://gcore.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/assets/tv-splash/splash-mountain.jpg",
@@ -7,8 +7,8 @@
   },
   "subscriptions": [],
   "epgUrls": [
-    "https://broadcastatlas.com/guide.xml.gz",
-    "https://epg.112114.xyz/pp.xml"
+    "https://epg.112114.xyz/pp.xml",
+    "https://broadcastatlas.com/guide.xml.gz"
   ],
   "groups": [
     {
