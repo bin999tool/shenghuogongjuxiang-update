@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 3,
   "splash": {
     "enabled": true,
     "imageUrl": "https://gcore.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/assets/tv-splash/splash-mountain.jpg",
@@ -7,8 +7,8 @@
   },
   "subscriptions": [],
   "epgUrls": [
-    "https://broadcastatlas.com/guide.xml.gz",
-    "https://epg.112114.xyz/pp.xml"
+    "https://epg.112114.xyz/pp.xml",
+    "https://broadcastatlas.com/guide.xml.gz"
   ],
   "groups": [
     {
@@ -599,6 +599,10 @@
         {
           "name": "高清720",
           "url": "https://news.cgtn.com/resource/live/english/cgtn-news.m3u8"
+        },
+        {
+          "name": "备用1080",
+          "url": "https://english-livebkali.cgtn.com/live/encgtn.m3u8"
         }
       ]
     },
@@ -644,7 +648,12 @@
       "epgId": "Arirang.kr@SD",
       "sort": 4,
       "hidden": false,
-      "lines": []
+      "lines": [
+        {
+          "name": "高清1080",
+          "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+        }
+      ]
     },
     {
       "id": "bbc-news",
@@ -669,7 +678,12 @@
       "epgId": "CGTNDocumentary.cn@SD",
       "sort": 6,
       "hidden": false,
-      "lines": []
+      "lines": [
+        {
+          "name": "高清1080",
+          "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8"
+        }
+      ]
     },
     {
       "id": "dw",
@@ -733,7 +747,16 @@
       "epgId": "NHKWorldJapan.jp@SD",
       "sort": 11,
       "hidden": false,
-      "lines": []
+      "lines": [
+        {
+          "name": "高清720",
+          "url": "https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8"
+        },
+        {
+          "name": "备用1080",
+          "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8"
+        }
+      ]
     },
     {
       "id": "trt-world",
@@ -750,5 +773,6 @@
         }
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-12-05"
 }
