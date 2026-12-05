@@ -1,15 +1,16 @@
 {
-  "version": 4,
+  "version": 5,
+  "updatedAt": "2026-12-05",
   "splash": {
     "enabled": true,
-    "imageUrl": "https://gcore.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/assets/tv-splash/splash-mountain.jpg",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/tv-splash/splash-lake.jpg",
     "durationSec": 3
   },
-  "subscriptions": [],
   "epgUrls": [
     "https://epg.112114.xyz/pp.xml",
     "https://broadcastatlas.com/guide.xml.gz"
   ],
+  "subscriptions": [],
   "groups": [
     {
       "id": "cctv",
@@ -27,6 +28,1313 @@
       "sort": 3
     }
   ],
-  "channels": [],
-  "updatedAt": "2026-12-05"
+  "channels": [
+    {
+      "id": "cctv1",
+      "name": "CCTV-1综合",
+      "groupId": "cctv",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/cctv1.png",
+      "epgId": "CCTV1.cn@SD",
+      "sort": 1,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://198.204.228.26/live/cctv1hd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://204.12.221.218:8181/3m1080p/cctv1.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://74.91.26.218:82/live/cctv1hd.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cctv2",
+      "name": "CCTV-2财经",
+      "groupId": "cctv",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/cctv2.png",
+      "epgId": "CCTV2.cn@SD",
+      "sort": 2,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://192.151.150.154/live/cctv2hd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://198.204.228.26/live/cctv2hd.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://204.12.221.218:8181/3m1080p/cctv2.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cctv3",
+      "name": "CCTV-3综艺",
+      "groupId": "cctv",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/cctv3.png",
+      "epgId": "CCTV3.cn@SD",
+      "sort": 3,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/cctv3hd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://69.30.245.50/live/cctv3.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://74.91.26.218:82/live/cctv3hd.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cctv4",
+      "name": "CCTV-4中文国际",
+      "groupId": "cctv",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/cctv4.png",
+      "epgId": "CCTV4Asia.cn@SD",
+      "sort": 4,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/cctv4hd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://173.208.212.130:8181/1080p/cctv4.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub"
+        }
+      ]
+    },
+    {
+      "id": "cctv6",
+      "name": "CCTV-6电影",
+      "groupId": "cctv",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/cctv6.png",
+      "epgId": "CCTV6.cn@SD",
+      "sort": 5,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://198.204.228.26/live/cctv6hd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://198.204.240.250:82/live/cctv6.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd"
+        }
+      ]
+    },
+    {
+      "id": "cctv7",
+      "name": "CCTV-7国防军事",
+      "groupId": "cctv",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/cctv7.png",
+      "epgId": "CCTV7.cn@SD",
+      "sort": 6,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/cctv7hd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://69.30.245.50/live/cctv7.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://74.91.26.218:82/live/cctv7hd.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cctv8",
+      "name": "CCTV-8电视剧",
+      "groupId": "cctv",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/cctv8.png",
+      "epgId": "CCTV8.cn@SD",
+      "sort": 7,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://192.151.150.154/live/cctv8k.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://69.30.245.50/live/cctv8.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://74.91.26.218:82/live/cctv8hd.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cctv9",
+      "name": "CCTV-9纪录",
+      "groupId": "cctv",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/cctv9.png",
+      "epgId": "CCTV9.cn@SD",
+      "sort": 8,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/cctv9hd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://192.151.150.154/live/cctv9hd.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://198.204.228.26/live/cctv9hd.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cctv10",
+      "name": "CCTV-10科教",
+      "groupId": "cctv",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/cctv10.png",
+      "epgId": "CCTV10.cn@SD",
+      "sort": 9,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8",
+          "codec": "avc",
+          "height": 576
+        },
+        {
+          "name": "社区源2",
+          "url": "http://204.12.221.218:8181/3m1080p/cctv10.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009"
+        }
+      ]
+    },
+    {
+      "id": "cctv13",
+      "name": "CCTV-13新闻",
+      "groupId": "cctv",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/cctv13.png",
+      "epgId": "CCTV13.cn@SD",
+      "sort": 10,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://74.91.26.218:82/live/cctv13hd.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cctv15",
+      "name": "CCTV-15音乐",
+      "groupId": "cctv",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/cctv15.png",
+      "epgId": "CCTV15.cn@SD",
+      "sort": 11,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://74.91.26.218:82/live/cctv15hd.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cctv17",
+      "name": "CCTV-17农业农村",
+      "groupId": "cctv",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/cctv17.png",
+      "epgId": "CCTV17.cn@HD",
+      "sort": 12,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://74.91.26.218:82/live/cctv17hd.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "anhui-tv",
+      "name": "安徽卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/anhui-tv.png",
+      "epgId": "AnhuiTV.cn@SD",
+      "sort": 1,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/ahwshd.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "beijing-tv",
+      "name": "北京卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/beijing-tv.png",
+      "epgId": "BeijingSatelliteTV.cn@SD",
+      "sort": 2,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009"
+        }
+      ]
+    },
+    {
+      "id": "bingtuan-tv",
+      "name": "兵团卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/bingtuan-tv.png",
+      "epgId": "BingtuanTV.cn@SD",
+      "sort": 3,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://liveout.btzx.com.cn/62ds9e/yil08g.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "chongqing-tv",
+      "name": "重庆卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/chongqing-tv.png",
+      "epgId": "ChongqingTV.cn@SD",
+      "sort": 4,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/cqwshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd"
+        }
+      ]
+    },
+    {
+      "id": "dongnan-tv",
+      "name": "福建东南卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/dongnan-tv.png",
+      "epgId": "SETV.cn@SD",
+      "sort": 5,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub"
+        }
+      ]
+    },
+    {
+      "id": "gansu-tv",
+      "name": "甘肃卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/gansu-tv.png",
+      "epgId": "GansuTV.cn@SD",
+      "sort": 6,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub"
+        }
+      ]
+    },
+    {
+      "id": "guangdong-tv",
+      "name": "广东卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/guangdong-tv.png",
+      "epgId": "GuangdongSatelliteTV.cn@SD",
+      "sort": 7,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub"
+        },
+        {
+          "name": "社区源2",
+          "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4"
+        }
+      ]
+    },
+    {
+      "id": "guangxi-tv",
+      "name": "广西卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/guangxi-tv.png",
+      "epgId": "GuangxiTV.cn@SD",
+      "sort": 8,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/gxwshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub"
+        }
+      ]
+    },
+    {
+      "id": "guizhou-tv",
+      "name": "贵州卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/guizhou-tv.png",
+      "epgId": "GuizhouTV.cn@SD",
+      "sort": 9,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/gzwshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub"
+        }
+      ]
+    },
+    {
+      "id": "hebei-tv",
+      "name": "河北卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/hebei-tv.png",
+      "epgId": "HebeiTV.cn@SD",
+      "sort": 10,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "https://event.pull.hebtv.com/live/live101.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "heilongjiang-tv",
+      "name": "黑龙江卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/heilongjiang-tv.png",
+      "epgId": "HeilongjiangTV.cn@SD",
+      "sort": 11,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/hljwshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd"
+        },
+        {
+          "name": "社区源3",
+          "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "henan-tv",
+      "name": "河南卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/henan-tv.png",
+      "epgId": "HenanTVSatellite.cn@SD",
+      "sort": 12,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/hawshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd"
+        }
+      ]
+    },
+    {
+      "id": "hubei-tv",
+      "name": "湖北卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/hubei-tv.png",
+      "epgId": "HubeiSatelliteTV.cn@SD",
+      "sort": 13,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/hbwshd.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "hunan-tv",
+      "name": "湖南卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/hunan-tv.png",
+      "epgId": "HunanTV.cn@SD",
+      "sort": 14,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/hnwshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://8.138.7.223/tv/api.php?id=hnws4k"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "jiangsu-tv",
+      "name": "江苏卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/jiangsu-tv.png",
+      "epgId": "JiangsuSatelliteTV.cn@SD",
+      "sort": 15,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/jswshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd"
+        }
+      ]
+    },
+    {
+      "id": "jiangxi-tv",
+      "name": "江西卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/jiangxi-tv.png",
+      "epgId": "JiangxiTV.cn@SD",
+      "sort": 16,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/jxwshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0"
+        }
+      ]
+    },
+    {
+      "id": "jilin-tv",
+      "name": "吉林卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/jilin-tv.png",
+      "epgId": "JilinTVStation.cn@SD",
+      "sort": 17,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/jlwshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub"
+        }
+      ]
+    },
+    {
+      "id": "liaoning-tv",
+      "name": "辽宁卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/liaoning-tv.png",
+      "epgId": "LiaoningTV.cn@SD",
+      "sort": 18,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/lnwshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd"
+        }
+      ]
+    },
+    {
+      "id": "neimenggu-tv",
+      "name": "内蒙古卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/neimenggu-tv.png",
+      "epgId": "NeiMonggolChineseTV.cn@SD",
+      "sort": 19,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/nmgws.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ningxia-tv",
+      "name": "宁夏卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/ningxia-tv.png",
+      "epgId": "NingxiaSatelliteChannel.cn@SD",
+      "sort": 20,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://198.204.228.26/live/nxws.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "qinghai-tv",
+      "name": "青海卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/qinghai-tv.png",
+      "epgId": "QinghaiTV.cn@SD",
+      "sort": 21,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws"
+        }
+      ]
+    },
+    {
+      "id": "sansha-tv",
+      "name": "三沙卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/sansha-tv.png",
+      "epgId": "SanshaTV.cn@SD",
+      "sort": 22,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/ssws.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://198.204.228.26/live/ssws.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ssws"
+        }
+      ]
+    },
+    {
+      "id": "shaanxi-tv",
+      "name": "陕西卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/shaanxi-tv.png",
+      "epgId": "ShaanxiTV.cn@SD",
+      "sort": 23,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/snwshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd"
+        }
+      ]
+    },
+    {
+      "id": "shandong-tv",
+      "name": "山东卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/shandong-tv.png",
+      "epgId": "ShandongTV.cn@SD",
+      "sort": 24,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://198.204.228.26/live/sdwshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub"
+        }
+      ]
+    },
+    {
+      "id": "dongfang-tv",
+      "name": "东方卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/dongfang-tv.png",
+      "epgId": "DragonTV.cn@SD",
+      "sort": 25,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "shanxi-tv",
+      "name": "山西卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/shanxi-tv.png",
+      "epgId": "ShanxiTV.cn@SD",
+      "sort": 26,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/sxwshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd"
+        }
+      ]
+    },
+    {
+      "id": "shenzhen-tv",
+      "name": "深圳卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/shenzhen-tv.png",
+      "epgId": "ShenzhenTV.cn@SD",
+      "sort": 27,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub"
+        }
+      ]
+    },
+    {
+      "id": "sichuan-tv",
+      "name": "四川卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/sichuan-tv.png",
+      "epgId": "SichuanTV1.cn@SD",
+      "sort": 28,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub"
+        }
+      ]
+    },
+    {
+      "id": "tianjin-tv",
+      "name": "天津卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/tianjin-tv.png",
+      "epgId": "TianjinTV.cn@SD",
+      "sort": 29,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd"
+        }
+      ]
+    },
+    {
+      "id": "xinjiang-tv",
+      "name": "新疆卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/xinjiang-tv.png",
+      "epgId": "XizangTVChinese.cn@SD",
+      "sort": 30,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/xjws.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "xizang-tv",
+      "name": "西藏卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/xizang-tv.png",
+      "epgId": "XizangTVTibetan.cn@SD",
+      "sort": 31,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0"
+        }
+      ]
+    },
+    {
+      "id": "zhejiang-tv",
+      "name": "浙江卫视",
+      "groupId": "weishi",
+      "logo": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/logos/zhejiang-tv.png",
+      "epgId": "ZhejiangSatelliteTV.cn@SD",
+      "sort": 32,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/zjwshd.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd"
+        }
+      ]
+    },
+    {
+      "id": "cmxahjrz1",
+      "name": "香港卫视",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 1,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "https://stream1.freetv.fun/5335c88a9a7d8b74173b491f480d4f94e8d3bd596af54478106aa2399e6c7917.ctv"
+        },
+        {
+          "name": "社区源3",
+          "url": "https://stream1.freetv.fun/5335c88a9a7d8b74173b491f480d4f94e8d3bd596af54478106aa2399e6c7917.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cmxahkgxn",
+      "name": "翡翠台",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 2,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://api.kkitv.itv888.vip:8080/streams/91wc8xdtj8/index.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://cdn6.163189.xyz/163189/fct4k"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://iptv.4666888.xyz/iptv2A.php?id=34"
+        }
+      ]
+    },
+    {
+      "id": "cmxahkjhx",
+      "name": "凤凰香港",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 3,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://api.kkitv.itv888.vip:8080/streams/mty4v56ud39/index.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhhk"
+        }
+      ]
+    },
+    {
+      "id": "cmxahklgv",
+      "name": "风云音乐",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 4,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://207.56.13.146:81/cdnlive/fyyy.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://iptv.666230.xyz/iptv/jsyd.php/G_FENGYUNYY-CQ"
+        }
+      ]
+    },
+    {
+      "id": "cmxahkmlo",
+      "name": "CHC家庭影院",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 5,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/chcjt.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://122.228.73.138:2380/hw1live.rxip.sc96655.com.huan.tv/live/jbtygqCHCjtyyH265_4000.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://148.135.93.213/live.php?id=CHC家庭影院"
+        }
+      ]
+    },
+    {
+      "id": "cmxahkpn5",
+      "name": "凤凰资讯",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 6,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://221.7.175.154:85/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://php.jdshipin.com/TVOD/iptv.php?id=fhzx"
+        }
+      ]
+    },
+    {
+      "id": "cmxahkqvg",
+      "name": "CHC动作电影",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 7,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/chcdz.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://122.228.73.138:2380/hw1live.rxip.sc96655.com.huan.tv/live/wqCHCdzdyH265_4000.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://198.204.228.26/live/chcdz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cmxahkvcx",
+      "name": "欢笑剧场",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 8,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/hxjchd.m3u8?auth=testpub"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://[2409:8087:5e00:24::1e]:6060/000000001000/5000000002000009455/1.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://goo.bkpcp.top/mg/hxjc"
+        }
+      ]
+    },
+    {
+      "id": "cmxahkx9c",
+      "name": "金鹰纪实",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 9,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "https://hls-gateway.vpstv.net/streams/708834.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "https://stream1.freetv.fun/jin-ying-ji-shi-22.ctv"
+        },
+        {
+          "name": "社区源3",
+          "url": "https://stream1.freetv.fun/jin-ying-ji-shi-35.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cmxahkyly",
+      "name": "大湾区卫视",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 10,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/nfws.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://198.204.228.26/live/nfws.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub"
+        }
+      ]
+    },
+    {
+      "id": "cmxahl04p",
+      "name": "上海纪实",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 11,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "https://stream1.freetv.fun/ipv6-shang-hai-ji-shi-ren-wen-5.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "https://stream1.freetv.fun/shang-hai-ji-shi-ren-wen-1.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cmxahl1zb",
+      "name": "CETV-1",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 12,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv1hd"
+        }
+      ]
+    },
+    {
+      "id": "cmxahl3j0",
+      "name": "CETV-2",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 13,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://[2409:8087:1:20:20::2c]/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226537/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E7AxXs4eTU2oiWrhopr9sHw%7E_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNNxsM0Bor098BJglrhfEQTl%2CEND"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://[2409:8087:1a0b:df::4013]:80/ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221226425/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cmxahl5uw",
+      "name": "CETV-4",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 14,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cmxahl752",
+      "name": "兵器科技",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 15,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub"
+        }
+      ]
+    },
+    {
+      "id": "cmxahlan7",
+      "name": "厦门卫视",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 16,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/xmws.m3u8"
+        },
+        {
+          "name": "社区源2",
+          "url": "http://198.204.228.26/live/xmws.m3u8"
+        },
+        {
+          "name": "社区源3",
+          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws"
+        }
+      ]
+    },
+    {
+      "id": "cmxahleln",
+      "name": "第一剧场",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 17,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/dyjc.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cmxahlgvj",
+      "name": "风云剧场",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 18,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://173.208.212.130:8181/720p/fyjc.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cmxahliln",
+      "name": "怀旧剧场",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 19,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub"
+        }
+      ]
+    },
+    {
+      "id": "cmxahlkvh",
+      "name": "文化精品",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 20,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://107.150.60.122/live/ysjp.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cmxahlp0m",
+      "name": "东方影视",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 21,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "https://live.chinacert.cftest5.cn/cnmg/live/617290047"
+        }
+      ]
+    },
+    {
+      "id": "cmxahlsv6",
+      "name": "延边卫视",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 22,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "https://srs.iyb983.cn/video/CYS/index.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cmxahlv5f",
+      "name": "法治天地",
+      "groupId": "custom",
+      "logo": "",
+      "epgId": "",
+      "sort": 23,
+      "hidden": false,
+      "lines": [
+        {
+          "name": "社区源1",
+          "url": "http://[2409:8087:5e01:24::16]:6610/000000001000/2000000002000000014/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000014&IASHttpSessionId=OTT19019320240419154124000281"
+        }
+      ]
+    }
+  ]
 }
