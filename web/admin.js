@@ -8,11 +8,12 @@ var OWNER = "bin999tool";
 var REPO = "shenghuogongjuxiang-update";
 var DATA_PATH = "channels.json";
 var API = "https://api.github.com";
+/* raw 源站优先（永远最新），jsDelivr 三节点兜底（jsDelivr @main 分支解析有延迟，2026-12-05 实测） */
 var NODES = [
+  "https://raw.githubusercontent.com/" + OWNER + "/" + REPO + "/main/" + DATA_PATH,
   "https://gcore.jsdelivr.net/gh/" + OWNER + "/" + REPO + "@main/" + DATA_PATH,
   "https://testingcf.jsdelivr.net/gh/" + OWNER + "/" + REPO + "@main/" + DATA_PATH,
-  "https://cdn.jsdelivr.net/gh/" + OWNER + "/" + REPO + "@main/" + DATA_PATH,
-  "https://raw.githubusercontent.com/" + OWNER + "/" + REPO + "/main/" + DATA_PATH
+  "https://cdn.jsdelivr.net/gh/" + OWNER + "/" + REPO + "@main/" + DATA_PATH
 ];
 var SPLASH_DEFAULT = "https://gcore.jsdelivr.net/gh/" + OWNER + "/" + REPO + "@main/assets/tv-splash/splash-mountain.jpg";
 var PRESETS = [
