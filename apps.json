@@ -28,9 +28,9 @@
           "path": "zaobao.json"
         },
         {
-          "path": "toolbox-share.json",
+          "kind": "share",
           "label": "分享设置",
-          "kind": "share"
+          "path": "toolbox-share.json"
         }
       ],
       "id": "toolbox",
@@ -62,9 +62,9 @@
           "path": "drugs.json"
         },
         {
-          "path": "share.json",
+          "kind": "share",
           "label": "分享设置",
-          "kind": "share"
+          "path": "share.json"
         }
       ],
       "id": "yaopin",
@@ -72,6 +72,30 @@
       "name": "原研药查询",
       "note": "与工具箱共用同一份药品数据",
       "package": "com.shenghuogongjuxiang.yaopin"
+    },
+    {
+      "dataFiles": [
+        {
+          "kind": "tvchannels",
+          "label": "电视节目",
+          "path": "channels.json"
+        },
+        {
+          "kind": "announcement",
+          "label": "公告管理",
+          "path": "tv-announcement.json"
+        },
+        {
+          "kind": "ads",
+          "label": "广告管理",
+          "path": "tv-ads.json"
+        }
+      ],
+      "id": "tvlive",
+      "manifestFile": "tv-manifest.json",
+      "name": "电视直播",
+      "note": "电视节目单在这里改，保存后电视上刷新就能看到",
+      "package": "com.binbin.tvlive"
     },
     {
       "dataFiles": [],
