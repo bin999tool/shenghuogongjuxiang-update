@@ -1,10 +1,10 @@
 {
   "app": "admin",
-  "versionCode": 19,
-  "versionName": "1.1.16",
-  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=ccaksa",
+  "versionCode": 20,
+  "versionName": "1.1.17",
+  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=zywj46",
   "apkMirrors": [],
   "notes": "修复已知问题。",
-  "updatedAt": "2026-12-04",
-  "apkSha256": "dbc9da05bac30c112875f8828c1843eda1806db53bfc9a39aba4ef1f6e293419"
+  "updatedAt": "2026-12-05",
+  "apkSha256": "1e5055945fc05ba4e72732e63365e65ff4f854f85edbda0ea89ee13a9c411f68"
 }
