@@ -1,0 +1,32 @@
+{
+  "version": 4,
+  "splash": {
+    "enabled": true,
+    "imageUrl": "https://gcore.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/assets/tv-splash/splash-mountain.jpg",
+    "durationSec": 3
+  },
+  "subscriptions": [],
+  "epgUrls": [
+    "https://epg.112114.xyz/pp.xml",
+    "https://broadcastatlas.com/guide.xml.gz"
+  ],
+  "groups": [
+    {
+      "id": "cctv",
+      "name": "央视",
+      "sort": 1
+    },
+    {
+      "id": "weishi",
+      "name": "卫视",
+      "sort": 2
+    },
+    {
+      "id": "custom",
+      "name": "自定义",
+      "sort": 3
+    }
+  ],
+  "channels": [],
+  "updatedAt": "2026-12-05"
+}
