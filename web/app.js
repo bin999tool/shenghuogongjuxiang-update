@@ -8,7 +8,8 @@
 var CHANNEL_URLS = [
   "https://gcore.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/channels.json",
   "https://testingcf.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/channels.json",
-  "https://cdn.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/channels.json"
+  "https://cdn.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/channels.json",
+  "https://raw.githubusercontent.com/bin999tool/shenghuogongjuxiang-update/main/channels.json"
 ];
 var FALLBACK_URL = "channels.fallback.json";
 /* 节目单备用源：broadcastatlas 指南不带跨域头，浏览器读不到；epg.pw 国内指南带跨域头，按频道名匹配 */
@@ -19,13 +20,15 @@ var EPG_FALLBACKS = [
 /* 预置线路网页实测结论（2026-12-05，curl 带 Origin 头验证播放列表）：
    playable = https + 允许跨域 + H.264；conditional = 主列表通过、变体主机在验证网络不可达，待国内网络复测 */
 var WEB_VERIFIED = {
-  "dw-en": "playable",
-  "france24-en": "playable",
-  "aljazeera-en": "playable",
+  "dw": "playable",
+  "france24": "playable",
+  "aljazeera": "playable",
   "bbc-news": "playable",
   "trt-world": "playable",
   "abc-news-au": "playable",
-  "cgtn-en": "conditional"
+  "neimenggu-tv": "playable",
+  "zhejiang-tv": "playable",
+  "cgtn": "conditional"
 };
 
 var LS_CHANNELS = "tvlive.channels.v1";
@@ -169,7 +172,14 @@ function visibleChannels() {
 }
 function sortedGroups() {
   var gs = ((state.data && state.data.groups) || []).slice().sort(function (a, b) { return (a.sort || 0) - (b.sort || 0); });
+  var hasCustom = gs.some(function (g) { return g.id === "custom"; });
+  if (!hasCustom && state.custom.length) gs.push({ id: "custom", name: "自定义", sort: 999 });
   return gs;
+}
+function importGroupId() {
+  var gs = (state.data && state.data.groups) || [];
+  if (gs.some(function (g) { return g.id === "custom"; })) return "custom";
+  return "custom";
 }
 function channelsOfGroup(gid) {
   var all = visibleChannels();
@@ -529,7 +539,7 @@ function mergeCustom(items, persist) {
     state.custom.push({
       id: "custom-" + Math.abs(hashCode(it.url)),
       name: it.name || "未命名频道",
-      groupId: "custom",
+      groupId: importGroupId(),
       logo: it.logo || "",
       epgId: "",
       sort: 1000 + state.custom.length,
