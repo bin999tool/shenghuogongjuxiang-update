@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>电视直播 · 网页管理台</title>
+<meta name="theme-color" content="#0f1420">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<!-- 口令解锁 -->
+<div id="lockScreen" class="lock-screen">
+  <div class="lock-card">
+    <h1>电视直播 · 网页管理台</h1>
+    <p id="lockHint" class="lock-hint">请输入管理口令</p>
+    <input id="passInput" type="password" inputmode="numeric" autocomplete="current-password" placeholder="管理口令" aria-label="管理口令">
+    <input id="passInput2" type="password" inputmode="numeric" autocomplete="new-password" placeholder="再输入一次确认" aria-label="确认口令" class="hidden">
+    <button id="unlockBtn" type="button" class="primary big">进入管理台</button>
+    <p id="lockMsg" class="lock-msg" role="status"></p>
+    <p class="lock-note">口令只用来挡住随手打开页面的人，真正保护数据的是你的 GitHub 令牌。网页版口令保存在这台设备的浏览器里，和手机 APP管理台的口令互不影响；换设备时重新设置即可。连续输错 5 次会锁定 30 分钟。</p>
+  </div>
+</div>
+
+<div id="adminMain" class="hidden">
+  <header class="top">
+    <div class="top-row">
+      <h1>电视直播 · 网页管理台</h1>
+      <a class="back-link" href="index.html">打开播放页</a>
+    </div>
+    <div id="counts" class="counts">加载中…</div>
+    <div id="readonlyBanner" class="banner hidden">只读模式：还没有填入 GitHub 令牌，可以先查看和修改，填入令牌后才能保存到网上。修改会自动暂存在这台设备里，不会丢。</div>
+  </header>
+
+  <section class="card" id="tokenCard">
+    <h2>GitHub 令牌（保存数据要用）</h2>
+    <p class="warn">令牌只保存在这台设备的浏览器里，请只在自己的手机或电脑上使用。不要把令牌发给任何人。</p>
+    <div class="row">
+      <input id="tokenInput" type="password" placeholder="粘贴 GitHub 令牌（github_pat_ 开头）" autocomplete="off" aria-label="GitHub 令牌">
+      <button id="tokenSave" type="button" class="primary">保存并验证令牌</button>
+    </div>
+    <div class="row">
+      <span id="tokenState" class="state"></span>
+      <button id="tokenClear" type="button" class="danger">清除令牌并锁定</button>
+    </div>
+    <p class="note">令牌需要对仓库 bin999tool/shenghuogongjuxiang-update 有 Contents 读写权限（和手机 APP管理台用的是同一种令牌）。口令只是页面门锁，真正决定能不能改数据的是令牌。</p>
+  </section>
+
+  <section class="card">
+    <h2>频道</h2>
+    <div class="row">
+      <input id="chSearch" type="search" placeholder="搜索频道名" aria-label="搜索频道">
+      <select id="chFilter" aria-label="筛选">
+        <option value="all">全部</option>
+        <option value="nosrc">待添加源</option>
+        <option value="hidden">已隐藏</option>
+        <option value="playable">有线路</option>
+      </select>
+      <button id="addChannel" type="button" class="primary">＋ 新增频道</button>
+    </div>
+    <div id="channelList"></div>
+  </section>
+
+  <section class="card hidden" id="editorCard">
+    <h2 id="editorTitle">编辑频道</h2>
+    <label>频道名<input id="edName" type="text"></label>
+    <label>所属分类<select id="edGroup"></select></label>
+    <label>台标图片地址（可空）<input id="edLogo" type="url" placeholder="https://…"></label>
+    <label>节目单ID（epgId，可空）<input id="edEpg" type="text" placeholder="如 CCTV1.cn@SD"></label>
+    <label class="check"><input id="edHidden" type="checkbox"> 隐藏这个频道（电视和网页都不显示）</label>
+    <h3>播放线路</h3>
+    <div id="edLines"></div>
+    <button id="edAddLine" type="button">＋ 加一条线路</button>
+    <div class="row end">
+      <button id="edDelete" type="button" class="danger">删除频道</button>
+      <button id="edCancel" type="button">取消</button>
+      <button id="edSave" type="button" class="primary">确定</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>批量添加频道</h2>
+    <p class="note">每行一个，格式「频道名,地址」，也可以直接粘贴 M3U 播放列表全文。</p>
+    <textarea id="batchText" rows="6" placeholder="例如：&#10;湖南卫视,https://…/hunan.m3u8&#10;DW英语,https://…/dw.m3u8"></textarea>
+    <div class="row">
+      <label>加到分类<select id="batchGroup"></select></label>
+      <button id="batchAdd" type="button" class="primary">批量添加</button>
+      <span id="batchMsg" class="state"></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>分类管理</h2>
+    <div id="groupList"></div>
+    <div class="row">
+      <input id="newGroupName" type="text" placeholder="新分类名，如 地方台">
+      <button id="addGroup" type="button" class="primary">＋ 新增分类</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>开屏背景</h2>
+    <label class="check"><input id="splashEnabled" type="checkbox"> 启用开屏</label>
+    <div class="row">
+      <span>显示时长</span>
+      <button id="durMinus" type="button" class="stepper">−</button>
+      <span id="durVal">3 秒</span>
+      <button id="durPlus" type="button" class="stepper">＋</button>
+    </div>
+    <div id="presetGrid" class="preset-grid"></div>
+    <img id="splashPreview" class="splash-preview" alt="开屏预览">
+    <div class="row">
+      <label class="file-btn">上传我自己的图片<input id="splashFile" type="file" accept="image/*" hidden></label>
+      <button id="splashDefault" type="button">恢复默认（山峦晨光）</button>
+      <span id="splashMsg" class="state"></span>
+    </div>
+    <p class="note">上传的图片会自动缩小到 1920×1080 以内再存到你的仓库。上传需要令牌。</p>
+  </section>
+
+  <section class="card">
+    <h2>订阅接口</h2>
+    <p class="note">订阅的频道会合并进「自定义」分类；XMLTV 类型是节目单来源。电视和网页都会自动读取。</p>
+    <div id="subList"></div>
+    <div class="row">
+      <input id="subName" type="text" placeholder="名称，如 我的订阅">
+      <input id="subUrl" type="url" placeholder="订阅地址 https://…">
+      <select id="subType" aria-label="订阅类型">
+        <option value="m3u">M3U 列表</option>
+        <option value="txt">TXT 列表</option>
+        <option value="xmltv">XMLTV 节目单</option>
+      </select>
+      <button id="addSub" type="button" class="primary">＋ 添加订阅</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>节目单来源（按顺序尝试，第一个能用的为准）</h2>
+    <div id="epgList"></div>
+    <div class="row">
+      <input id="epgUrl" type="url" placeholder="节目单地址 https://…/guide.xml.gz">
+      <button id="addEpg" type="button" class="primary">＋ 添加</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>修改口令</h2>
+    <div class="row">
+      <input id="oldPass" type="password" placeholder="原口令" autocomplete="current-password">
+      <input id="newPass" type="password" placeholder="新口令" autocomplete="new-password">
+      <button id="changePass" type="button">修改口令</button>
+      <span id="passMsg" class="state"></span>
+    </div>
+  </section>
+
+  <div class="save-bar">
+    <span id="dirtyState" class="state">没有未保存的修改</span>
+    <button id="reloadBtn" type="button">重新读取网上数据</button>
+    <button id="saveBtn" type="button" class="primary big">保存到 GitHub</button>
+  </div>
+  <p id="saveMsg" class="save-msg" role="status"></p>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
