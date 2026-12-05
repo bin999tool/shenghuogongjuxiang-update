@@ -5,11 +5,13 @@
    网页可播判定：预置线路经 2026-12-05 实测（CORS/https/编码），见 WEB_VERIFIED；
    自行导入的线路按 https 规则判定，播放失败时给出真实原因，不假装能播。 */
 
+/* 读取顺序：raw 源站最先（永远最新，5 秒超时），再 jsDelivr 三节点兜底。
+   2026-12-05 实测 jsDelivr @main 分支解析有延迟（purge 后仍返回旧文件），故 raw 优先保新鲜、jsDelivr 保国内可达。 */
 var CHANNEL_URLS = [
+  "https://raw.githubusercontent.com/bin999tool/shenghuogongjuxiang-update/main/channels.json",
   "https://gcore.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/channels.json",
   "https://testingcf.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/channels.json",
-  "https://cdn.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/channels.json",
-  "https://raw.githubusercontent.com/bin999tool/shenghuogongjuxiang-update/main/channels.json"
+  "https://cdn.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/channels.json"
 ];
 var FALLBACK_URL = "channels.fallback.json";
 /* 节目单备用源：broadcastatlas 指南不带跨域头，浏览器读不到；epg.pw 国内指南带跨域头，按频道名匹配 */
@@ -86,10 +88,13 @@ function isPlayable(channel) { var s = channelStatus(channel); return s.kind ===
 
 /* ---------- 数据加载 ---------- */
 function fetchJson(url) {
-  return fetch(url, { cache: "no-store" }).then(function (r) {
+  var ctrl = ("AbortController" in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 6000) : null;
+  return fetch(url, { cache: "no-store", signal: ctrl ? ctrl.signal : undefined }).then(function (r) {
+    if (timer) clearTimeout(timer);
     if (!r.ok) throw new Error("HTTP " + r.status);
     return r.json();
-  });
+  }).catch(function (e) { if (timer) clearTimeout(timer); throw e; });
 }
 function fetchChannels() {
   var i = 0;
