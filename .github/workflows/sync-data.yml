@@ -1,14 +1,12 @@
 name: sync-data
 
-# 生活工具箱数据每日同步：抓油价/金属 → 更新 update-manifest.json 的 data 段
+# 生活工具箱数据同步：抓油价/金属 → 更新 update-manifest.json 的 data 段
 # → 提交回仓库 → 刷新 jsDelivr 缓存 → 回读校验。
-# 每天北京时间 08:20 自动跑（cron 为 UTC 00:20），09:20 再跑一次兜底
-# （GitHub 定时任务常延迟甚至漏跑；脚本幂等，重复跑只会刷新数据时间）；
-# 也可在 Actions 页手动触发。
+# 2026-12-05 用户决定关闭每日自动更新（油价调控之前不每天更新）：
+# 已移除 schedule 定时触发，仅保留手动触发（Actions 页 Run workflow）。
+# 日常数据更新由 Muse 侧定时任务负责，仅在调价生效日（roundDate 变化）写清单；
+# 本 workflow 与脚本保留备查，需要时可手动运行。
 on:
-  schedule:
-    - cron: "20 0 * * *"
-    - cron: "20 1 * * *"
   workflow_dispatch:
 
 permissions:
