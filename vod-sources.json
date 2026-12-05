@@ -1,5 +1,14 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-05",
-  "sources": []
+  "version": 2,
+  "updatedAt": "2026-12-06",
+  "sources": [
+    {
+      "id": "vod-mxatbovn",
+      "name": "测试",
+      "type": "tvbox-config",
+      "url": "http://yuan.haitangw.net/box/",
+      "enabled": true,
+      "sort": 10
+    }
+  ]
 }
