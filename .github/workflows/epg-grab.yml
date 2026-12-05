@@ -1,0 +1,99 @@
+# EPG self-grab workflow draft — commit to bin999tool/shenghuogongjuxiang-update
+# Path in repo: .github/workflows/epg-grab.yml
+# Purpose: daily-grab CCTV/卫视 programme guide from tv.cctv.com with the
+# iptv-org/epg grabber (Unlicense) and publish epg.xml + epg.xml.gz in-repo,
+# served to the TV app via jsDelivr. This becomes the PRIMARY EPG source;
+# broadcastatlas + epg.112114.xyz remain fallbacks in channels.json epgUrls.
+#
+# Auth: default GITHUB_TOKEN with contents:write (same repo). No extra PAT
+# needed. The workflow file itself is committed via the contents API
+# (github_manifest.py put-file .github/workflows/epg-grab.yml).
+#
+# Caveats (honest):
+# - tv.cctv.com reachability from GitHub-hosted runners is UNTESTED; Chinese
+#   broadcaster sites sometimes throttle/block datacenter IPs. First run must
+#   be watched; if the grab returns 0 programmes, keep community guides as
+#   primary and revisit (e.g. self-hosted runner or different grabber site).
+# - Grabbers break when the source site changes markup; iptv-org/epg is
+#   actively maintained (pushed 2026-12-04) but a site change can zero-out a
+#   run. The job fails loudly (exit 1) instead of publishing an empty guide,
+#   so the previous epg.xml stays live.
+# - tv.cctv.com channel list (89) covers CCTV-1..15, CCTV-5+, CCTV-4
+#   Europe/America and most 卫视. It does NOT cover CCTV-16/17, 重庆卫视,
+#   福建东南卫视, 陕西卫视, 兵团卫视, 三沙卫视, 海南卫视 — those rely on the
+#   fallback guides (112114 Chinese-name ids). The TV app must MERGE guides.
+# - Runtime: typically 2-10 minutes depending on site response.
+
+name: epg-grab
+
+on:
+  schedule:
+    - cron: "0 21 * * *" # 21:00 UTC = 05:00 Asia/Shanghai next day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg-grab
+  cancel-in-progress: false
+
+jobs:
+  grab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout update repo
+        uses: actions/checkout@v4
+
+      - name: Checkout iptv-org/epg grabber
+        uses: actions/checkout@v4
+        with:
+          repository: iptv-org/epg
+          path: .epg-grabber
+          ref: master
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install grabber dependencies
+        working-directory: .epg-grabber
+        run: npm install --no-audit --no-fund
+
+      - name: Grab tv.cctv.com guide (CCTV + 卫视)
+        working-directory: .epg-grabber
+        run: >
+          npm run grab --
+          --sites=tv.cctv.com
+          --output=../epg.xml
+          --gzip
+          --maxConnections=10
+
+      - name: Sanity-check guide (fail instead of publishing empty)
+        run: |
+          test -s epg.xml
+          grep -q "<programme" epg.xml
+          count=$(grep -o "<programme" epg.xml | wc -l)
+          echo "programmes: $count"
+          test "$count" -gt 500
+
+      - name: Commit guide if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add epg.xml epg.xml.gz
+          if git diff --cached --quiet; then
+            echo "guide unchanged"
+          else
+            git commit -m "epg: daily tv.cctv.com grab"
+            git push
+          fi
+
+# After the first successful run, prepend the self-grabbed guide to
+# channels.json epgUrls (coordinator/admin edit, hot update, no APK):
+#   https://gcore.jsdelivr.net/gh/bin999tool/shenghuogongjuxiang-update@main/epg.xml.gz
+# Final order: [self-grab epg.xml.gz, broadcastatlas guide.xml.gz, 112114 pp.xml]
+# Note: jsDelivr caches @main; purge after each push if freshness matters
+# (existing release tooling already purges jsDelivr after manifest pushes).
