@@ -1,13 +1,13 @@
 {
   "apkMirrors": [
-    "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/drug-v1.0.12/yuan-yan-yao-cha-xun-android-release-v13.apk",
-    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/drug-v1.0.12/yuan-yan-yao-cha-xun-android-release-v13.apk"
+    "https://gh-proxy.com/https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/drug-v1.0.13/yuan-yan-yao-cha-xun-android-release-v14.apk",
+    "https://github.com/bin999tool/shenghuogongjuxiang-update/releases/download/drug-v1.0.13/yuan-yan-yao-cha-xun-android-release-v14.apk"
   ],
-  "apkSha256": "63f6a49f29675fa134bae06eebd2a8cc91677f036621fa5761b5c7075fbd3f5c",
-  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=kw56ac",
+  "apkSha256": "2417306845d79dde791ee863a8d8e04564f4571fdf0ad06937002dcb1dbb7c86",
+  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=htzibr",
   "app": "yaopin",
   "notes": "修复已知问题。",
-  "updatedAt": "2026-12-04",
-  "versionCode": 13,
-  "versionName": "1.0.12"
+  "updatedAt": "2026-12-05",
+  "versionCode": 14,
+  "versionName": "1.0.13"
 }
