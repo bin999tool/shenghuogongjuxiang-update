@@ -16,6 +16,9 @@
 - 新轮次须满足 新价 ≈ 旧价 + 涨跌（容差 0.02），不符则拒绝油价部分。
 - 源站轮次倒退（roundDate 早于现有）→ 拒绝油价部分。
 - 任一数据源抓取失败 → 保留对应旧数据，绝不编造；两部分都失败则不写文件。
+- 金属新鲜度：源站行情时间早于清单已有值（新浪 SGE 曾停在前一日 23:59 旧值）
+  → 不写新值；已有金价经沪金主连交叉核对仍最新时视为已最新（不算失败），
+  否则部分成功告警。金价另与沪金主连交叉核对，偏差 >3% 拒绝。
 - 7 省 89 号上游未公布：估算值不写入（保持 null，与现清单行为一致）；
   四川二/三价区、陕西陕南用差价法/官方表填值。
 
@@ -127,33 +130,117 @@ def _num(x):
     return int(f) if f == int(f) else f
 
 
-def fetch_metals():
+def _parse_dt(s):
+    """解析行情时间（'2026-12-05 02:30' / '2026-12-05 02:30:00' / '2026-12-05'），失败返回 None。"""
+    if not s:
+        return None
+    s = str(s).strip()
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(s, fmt).replace(tzinfo=CST)
+        except ValueError:
+            continue
+    return None
+
+
+def fetch_metals(prev_metals=None):
     """新浪财经接口：上金所 Au99.99 + 沪银/沪铜/铁矿石/螺纹钢主连。
     nf_ 字段：[8]最新价 [10]昨结算 [17]日期；涨跌幅=(最新-昨结算)/昨结算。
-    SGE_AU9999 字段：[3]最新价 [16]行情时间 [17]涨跌幅%。"""
-    hq = _sina_hq(["SGE_AU9999", "nf_AG0", "nf_CU0", "nf_I0", "nf_RB0"])
+    SGE_AU9999 字段：[3]最新价 [16]行情时间 [17]涨跌幅%。
+
+    新鲜度规则（2026-12-05 修复：新浪 SGE 现货字段曾停在前一日 23:59 的旧值，
+    无校验时会把旧价标成当日写入）：
+    - 源站任一品种的行情时间早于清单已有值 → 判定源站滞后，整段不写新值；
+      若已有金价经沪金主连（nf_AU0）交叉核对仍是最新（偏差 ≤3%），视为已最新，
+      保留旧段并返回 status='current'（不算失败）；否则抛错走部分成功（运行标红告警）。
+    - 源站不旧于已有值时，再用沪金主连交叉核对金价：偏差 >3% 视为源站异常，抛错保留旧段。
+    - asOf 写金价行情日期（不再无条件写运行当天）。
+    返回 (metals 段, status)，status 为 'updated' 或 'current'。"""
+    hq = _sina_hq(["SGE_AU9999", "nf_AU0", "nf_AG0", "nf_CU0", "nf_I0", "nf_RB0"])
     for code in ("SGE_AU9999", "nf_AG0", "nf_CU0", "nf_I0", "nf_RB0"):
         if code not in hq or len(hq[code]) < 18:
             raise RuntimeError(f"新浪接口缺少 {code} 数据")
-    today = datetime.now(CST).strftime("%Y-%m-%d")
-
-    def fut(code, source):
-        f = hq[code]
-        latest, prev = float(f[8]), float(f[10])
-        if latest <= 0 or prev <= 0:
-            raise RuntimeError(f"{code} 价格异常: {latest}/{prev}")
-        pct = round((latest - prev) / prev * 100, 2)
-        if abs(pct) > 30:
-            raise RuntimeError(f"{code} 涨跌幅异常: {pct}")
-        return {"price": _num(latest), "changePct": pct, "source": source, "quoteTime": f[17]}
 
     au = hq["SGE_AU9999"]
     gold_price = float(au[3])
     gold_pct = float(au[17].rstrip("%"))
     if gold_price <= 0 or abs(gold_pct) > 30:
         raise RuntimeError(f"黄金价格异常: {gold_price}/{gold_pct}")
+    gold_dt = _parse_dt(au[16])
+    if gold_dt is None:
+        raise RuntimeError(f"黄金行情时间无法解析: {au[16]!r}")
+    now = datetime.now(CST)
+    if gold_dt > now + timedelta(hours=1):
+        raise RuntimeError(f"黄金行情时间在未来: {au[16]}")
+
+    fut_codes = {"silver": "nf_AG0", "copper": "nf_CU0", "ironOre": "nf_I0", "rebar": "nf_RB0"}
+    fut_dates = {}
+    for key, code in fut_codes.items():
+        d = _parse_dt(hq[code][17])
+        if d is None:
+            raise RuntimeError(f"{code} 行情日期无法解析: {hq[code][17]!r}")
+        fut_dates[key] = d.date()
+
+    prev = prev_metals or {}
+    prev_gold_dt = _parse_dt((prev.get("gold") or {}).get("quoteTime"))
+    prev_gold_price = (prev.get("gold") or {}).get("price")
+
+    # 沪金主连交叉核对（仅作校验，不替代上金所现货价）
+    au0_price = au0_date = None
+    if "nf_AU0" in hq and len(hq["nf_AU0"]) >= 18:
+        try:
+            au0_price = float(hq["nf_AU0"][8])
+            d = _parse_dt(hq["nf_AU0"][17])
+            au0_date = d.date() if d else None
+            if au0_price <= 0:
+                au0_price = None
+        except (TypeError, ValueError):
+            au0_price = None
+
+    def prev_is_current():
+        """已有金价是否仍是最新：沪金主连日期不旧于已有金价日期且偏差 ≤3%。"""
+        if prev_gold_dt is None or not prev_gold_price:
+            return False
+        if (now.date() - prev_gold_dt.date()).days > 4:
+            return False
+        if au0_price is None or au0_date is None:
+            return False
+        if au0_date < prev_gold_dt.date():
+            return False
+        return abs(float(prev_gold_price) - au0_price) / au0_price <= 0.03
+
+    stale = []
+    if prev_gold_dt is not None and gold_dt < prev_gold_dt:
+        stale.append(f"金价源站时间 {au[16][:16]} 早于已有 {prev['gold']['quoteTime']}")
+    for key, code in fut_codes.items():
+        pd = _parse_dt((prev.get(key) or {}).get("quoteTime"))
+        if pd is not None and fut_dates[key] < pd.date():
+            stale.append(f"{code} 源站日期 {fut_dates[key]} 早于已有 {pd.date()}")
+    if stale:
+        if prev_is_current():
+            print(f"[metals] 源站滞后（{'; '.join(stale)}），已有金价经沪金主连核对仍最新，保留旧段", file=sys.stderr)
+            return prev_metals, "current"
+        raise RuntimeError("源站行情滞后且已有数据无法确认最新: " + "; ".join(stale))
+
+    if (now.date() - gold_dt.date()).days > 4:
+        raise RuntimeError(f"黄金行情过旧: {au[16]}")
+    if au0_price is not None and au0_date is not None and (now.date() - au0_date).days <= 4:
+        dev = abs(gold_price - au0_price) / au0_price
+        if dev > 0.03:
+            raise RuntimeError(f"金价与沪金主连偏差过大: 现货 {gold_price} vs 主连 {au0_price}（{dev:.1%}）")
+
+    def fut(code, source):
+        f = hq[code]
+        latest, prev_settle = float(f[8]), float(f[10])
+        if latest <= 0 or prev_settle <= 0:
+            raise RuntimeError(f"{code} 价格异常: {latest}/{prev_settle}")
+        pct = round((latest - prev_settle) / prev_settle * 100, 2)
+        if abs(pct) > 30:
+            raise RuntimeError(f"{code} 涨跌幅异常: {pct}")
+        return {"price": _num(latest), "changePct": pct, "source": source, "quoteTime": f[17]}
+
     return {
-        "asOf": today,
+        "asOf": gold_dt.strftime("%Y-%m-%d"),
         "gold": {
             "price": _num(gold_price),
             "changePct": gold_pct,
@@ -164,7 +251,7 @@ def fetch_metals():
         "copper": fut("nf_CU0", "沪铜主连"),
         "ironOre": fut("nf_I0", "铁矿石主连"),
         "rebar": fut("nf_RB0", "螺纹钢主连"),
-    }
+    }, "updated"
 
 
 # ---------------------------------------------------------------- 校验与组装
@@ -236,9 +323,13 @@ def main():
         print(f"[oil] 抓取失败，保留旧数据: {e}", file=sys.stderr)
 
     try:
-        data["metals"] = fetch_metals()
+        metals, m_status = fetch_metals(prev_metals=data.get("metals"))
+        data["metals"] = metals
         metals_ok = True
-        print(f"[metals] 已更新: 金 {data['metals']['gold']['price']}, 银 {data['metals']['silver']['price']}")
+        if m_status == "current":
+            print(f"[metals] 已有数据为最新（金 {metals['gold']['price']} @ {metals['gold']['quoteTime']}），不覆盖")
+        else:
+            print(f"[metals] 已更新: 金 {metals['gold']['price']}, 银 {metals['silver']['price']}")
     except Exception as e:  # noqa: BLE001
         print(f"[metals] 抓取失败，保留旧数据: {e}", file=sys.stderr)
 
