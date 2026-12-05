@@ -1,0 +1,53 @@
+{
+    "lists": [
+        {
+            "enabled": true,
+            "format": "m3u",
+            "name": "Guovin iptv-api\uff08M3U\uff09",
+            "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+        },
+        {
+            "enabled": true,
+            "format": "txt",
+            "name": "Guovin iptv-api\uff08TXT\uff09",
+            "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt"
+        },
+        {
+            "enabled": true,
+            "format": "m3u",
+            "name": "suxuang myIPTV IPv4",
+            "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u"
+        },
+        {
+            "enabled": true,
+            "format": "m3u",
+            "name": "iptv-org \u4e2d\u56fd",
+            "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u"
+        },
+        {
+            "enabled": true,
+            "format": "m3u",
+            "name": "fanmingming IPv6",
+            "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u"
+        },
+        {
+            "enabled": true,
+            "format": "m3u",
+            "name": "vbskycn IPv4",
+            "url": "https://live.zbds.top/tv/iptv4.m3u"
+        },
+        {
+            "enabled": true,
+            "format": "m3u",
+            "name": "APTV\uff08Kimentanm\uff09",
+            "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
+        },
+        {
+            "enabled": false,
+            "format": "m3u",
+            "name": "YueChan Live\uff08\u7ec4\u64ad\u6e90\uff0c\u9ed8\u8ba4\u5173\uff09",
+            "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u"
+        }
+    ],
+    "version": 1
+}
