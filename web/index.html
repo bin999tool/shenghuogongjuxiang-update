@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>电视直播</title>
+<meta name="description" content="电视直播网页版：央视、卫视、国际频道在线观看">
+<meta name="theme-color" content="#0f1420">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="splash" class="splash hidden" role="button" aria-label="点击进入">
+  <div class="splash-inner">
+    <div class="splash-title">电视直播</div>
+    <div class="splash-sub">正在加载频道…（点任意处进入）</div>
+  </div>
+</div>
+
+<header id="topbar">
+  <div class="brand">
+    <h1>电视直播</h1>
+    <span id="dataStatus" class="data-status">加载中…</span>
+  </div>
+  <div class="tools">
+    <input id="search" type="search" placeholder="搜索频道，如 CCTV、湖南、DW" aria-label="搜索频道">
+    <label class="toggle"><input id="onlyPlayable" type="checkbox"> 仅看可播放</label>
+  </div>
+  <details class="import-box">
+    <summary>导入我自己的频道（M3U / TXT）</summary>
+    <div class="import-row">
+      <input id="importUrl" type="url" placeholder="粘贴订阅链接 https://…/list.m3u">
+      <button id="importUrlBtn" type="button">按链接导入</button>
+    </div>
+    <div class="import-row">
+      <label class="file-btn">选择文件导入<input id="importFile" type="file" accept=".m3u,.m3u8,.txt" hidden></label>
+      <button id="clearCustom" type="button">清除已导入</button>
+      <span id="importMsg" class="import-msg"></span>
+    </div>
+    <p class="import-note">导入的频道会放进「自定义」分类，保存在这台设备的浏览器里。网页只能播放浏览器允许的线路（https 且允许跨域），播不了的会写明原因。</p>
+  </details>
+</header>
+
+<div id="layout">
+  <aside id="groups" aria-label="频道分类"></aside>
+  <main id="main">
+    <section id="playerCard" class="player-card">
+      <div class="video-wrap">
+        <video id="video" controls playsinline webkit-playsinline></video>
+        <div id="videoHint" class="video-hint">在下面选一个带「播放」的频道开始看</div>
+      </div>
+      <div class="now-box">
+        <div class="now-title-row">
+          <span id="nowName" class="now-name">未选择频道</span>
+          <button id="favBtn" type="button" class="fav-btn hidden">☆ 收藏</button>
+        </div>
+        <div id="nowEpg" class="now-epg"></div>
+        <div id="lineBtns" class="line-btns"></div>
+        <div id="playStatus" class="play-status" role="status"></div>
+      </div>
+    </section>
+    <section>
+      <h2 id="gridTitle" class="grid-title">全部频道</h2>
+      <div id="grid" class="grid"></div>
+      <p id="emptyMsg" class="empty hidden">没有符合条件的频道。</p>
+    </section>
+    <section class="share-card">
+      <h2>分享 / 添加到主屏幕</h2>
+      <div class="share-flex">
+        <img src="qr.png" alt="电视直播二维码" class="qr-img">
+        <div>
+          <p><b>扫码打开：</b>用手机相机或微信扫一扫左边的二维码，就能打开电视直播。</p>
+          <p><b>像APP一样打开：</b>手机浏览器打开本页后，点浏览器菜单里的「添加到主屏幕」（苹果 Safari 点分享按钮再选「添加到主屏幕」），桌面上会出现「电视直播」图标，以后点图标就能看，不用记网址。</p>
+          <p class="share-url" id="shareUrl"></p>
+        </div>
+      </div>
+    </section>
+    <footer class="foot">
+      <p>节目单与频道数据自动更新。标「待添加源」的频道还没有官方公开线路，可在管理台添加后这里自动同步；标「网页暂不支持」的是浏览器限制，电视版可正常播放。</p>
+      <p><a href="admin.html">网页管理台</a>（改频道、开屏、订阅用，需口令）</p>
+    </footer>
+  </main>
+</div>
+
+<script src="hls.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
