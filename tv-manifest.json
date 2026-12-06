@@ -1,13 +1,14 @@
 {
   "app": "tvlive",
-  "versionCode": 7,
-  "versionName": "1.1.3",
-  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=cqarhr",
+  "versionCode": 8,
+  "versionName": "1.1.4",
+  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=n36kqx",
   "apkMirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/shenghuogongjuxiang-update/main/releases/tvlive-1.1.3.apk",
-    "https://raw.githubusercontent.com/bin999tool/shenghuogongjuxiang-update/main/releases/tvlive-1.1.3.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/shenghuogongjuxiang-update/main/releases/tvlive-1.1.4.apk",
+    "https://raw.githubusercontent.com/bin999tool/shenghuogongjuxiang-update/main/releases/tvlive-1.1.4.apk"
   ],
-  "apkSha256": "bfb48b4ea5c2c2df1f9ef8434b796364ae4470ab2d962ca5e87b5d7b787e60d6",
+  "apkSha256": "c0f1445beaf5ddaf37f08fa54b2603e1e3b9e23cc6843429a8d48557034daa83",
+  "apkSize": 6263053,
   "notes": "修复已知问题。",
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-06"
 }
