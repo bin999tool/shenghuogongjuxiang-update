@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "updatedAt": "2026-12-07",
   "splash": {
     "enabled": true,
@@ -187,14 +187,6 @@
       "sort": 8,
       "hidden": false,
       "lines": [
-        {
-          "name": "社区源1",
-          "url": "http://192.151.150.154/live/cctv8k.m3u8"
-        },
-        {
-          "name": "社区源2",
-          "url": "http://69.30.245.50/live/cctv8.m3u8"
-        },
         {
           "name": "社区源3",
           "url": "http://74.91.26.218:82/live/cctv8hd.m3u8"
@@ -627,10 +619,6 @@
         {
           "name": "社区源1",
           "url": "http://107.150.60.122/live/snwshd.m3u8"
-        },
-        {
-          "name": "社区源2",
-          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd"
         }
       ]
     },
@@ -642,16 +630,7 @@
       "epgId": "ShandongTV.cn@SD",
       "sort": 25,
       "hidden": false,
-      "lines": [
-        {
-          "name": "社区源1",
-          "url": "http://198.204.228.26/live/sdwshd.m3u8"
-        },
-        {
-          "name": "社区源2",
-          "url": "http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub"
-        }
-      ]
+      "lines": []
     },
     {
       "id": "dongfang-tv",
@@ -665,14 +644,6 @@
         {
           "name": "社区源1",
           "url": "http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009"
-        },
-        {
-          "name": "社区源2",
-          "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
-        },
-        {
-          "name": "社区源3",
-          "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8"
         }
       ]
     },
@@ -684,16 +655,7 @@
       "epgId": "ShanxiTV.cn@SD",
       "sort": 27,
       "hidden": false,
-      "lines": [
-        {
-          "name": "社区源1",
-          "url": "http://107.150.60.122/live/sxwshd.m3u8"
-        },
-        {
-          "name": "社区源2",
-          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd"
-        }
-      ]
+      "lines": []
     },
     {
       "id": "shenzhen-tv",
@@ -718,12 +680,7 @@
       "epgId": "SichuanTV1.cn@SD",
       "sort": 29,
       "hidden": false,
-      "lines": [
-        {
-          "name": "社区源1",
-          "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd"
-        }
-      ]
+      "lines": []
     },
     {
       "id": "tianjin-tv",
