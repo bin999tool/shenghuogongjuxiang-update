@@ -1,11 +1,10 @@
 {
+  "app": "guanlitai",
+  "versionCode": 24,
+  "versionName": "1.1.21",
+  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=9f9m23",
   "apkMirrors": [],
-  "apkSha256": "40012e3a8abb0dcd7dbd8c2f8e8daacaa57313442cd79a67d37f5c60c9bcc3e0",
-  "apkSize": 48595809,
-  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=jwfkdq",
-  "app": "admin",
-  "notes": "修复已知问题。",
-  "updatedAt": "2026-12-06",
-  "versionCode": 23,
-  "versionName": "1.1.20"
+  "apkSize": 48608097,
+  "apkSha256": "6bd401254a7227f08ba296da7bafa044a5916d4f221376a430b4edcd52a6221b",
+  "notes": "修复已知问题。"
 }
