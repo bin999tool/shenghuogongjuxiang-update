@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "updatedAt": "2026-12-07",
   "sources": [
     {
@@ -17,6 +17,14 @@
       "url": "https://subocaiji.com/api.php/provide/vod/at/xml",
       "enabled": true,
       "sort": 20
+    },
+    {
+      "id": "vod-mxd2hflv",
+      "name": "茅台资源",
+      "type": "cms-json",
+      "url": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "enabled": true,
+      "sort": 30
     }
   ]
 }
