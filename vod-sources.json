@@ -1,22 +1,14 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-06",
+  "version": 4,
+  "updatedAt": "2026-12-07",
   "sources": [
     {
-      "id": "vod-mxatbovn",
-      "name": "测试",
-      "type": "tvbox-config",
-      "url": "https://9280.kstore.space/aiwex.json",
+      "id": "vod-mxcjehs7",
+      "name": "素博资源",
+      "type": "cms-xml",
+      "url": "https://subocaiji.com/api.php/provide/vod/at/xml",
       "enabled": true,
       "sort": 10
-    },
-    {
-      "id": "vod-mxatlq7b",
-      "name": "测试",
-      "type": "cms-json",
-      "url": "https://uuzy.me/api.php/provide/vod/",
-      "enabled": true,
-      "sort": 20
     }
   ]
 }
