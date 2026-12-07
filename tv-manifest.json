@@ -2,8 +2,9 @@
   "app": "tvlive",
   "versionCode": 11,
   "versionName": "1.1.7",
-  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=f553sc",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/tvlive-1.1.7.apk",
   "apkMirrors": [
+    "https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/tvlive-1.1.7.apk",
     "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/shenghuogongjuxiang-update/main/releases/tvlive-1.1.7.apk",
     "https://raw.githubusercontent.com/bin999tool/shenghuogongjuxiang-update/main/releases/tvlive-1.1.7.apk"
   ],
