@@ -1,7 +1,7 @@
 {
-  "version": 1,
-  "enabled": false,
-  "text": "",
+  "version": 2,
+  "enabled": true,
+  "text": "测试公告",
   "speed": "normal",
-  "updatedAt": "2026-12-07T07:45:00+08:00"
+  "updatedAt": "2026-12-07T15:39:23.938869"
 }
