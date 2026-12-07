@@ -1,1 +1,15 @@
-ewogICJ2ZXJzaW9uQ29kZSI6IDEsCiAgInZlcnNpb25OYW1lIjogIjEuMC4wIiwKICAiYXBrVXJsIjogImh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9naC9iaW45OTl0b29sL3R2LWRhdGFAbWFpbi9yZWxlYXNlcy9jaGF0YXBwLTEuMC4wLmFwayIsCiAgImFwa01pcnJvcnMiOiBbCiAgICAiaHR0cHM6Ly9nY29yZS5qc2RlbGl2ci5uZXQvZ2gvYmluOTk5dG9vbC90di1kYXRhQG1haW4vcmVsZWFzZXMvY2hhdGFwcC0xLjAuMC5hcGsiLAogICAgImh0dHBzOi8vdGVzdGluZ2NmLmpzZGVsaXZyLm5ldC9naC9iaW45OTl0b29sL3R2LWRhdGFAbWFpbi9yZWxlYXNlcy9jaGF0YXBwLTEuMC4wLmFwayIsCiAgICAiaHR0cHM6Ly9naC1wcm94eS5jb20vaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2Jpbjk5OXRvb2wvdHYtZGF0YS9tYWluL3JlbGVhc2VzL2NoYXRhcHAtMS4wLjAuYXBrIiwKICAgICJodHRwczovL2doZmFzdC50b3AvaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2Jpbjk5OXRvb2wvdHYtZGF0YS9tYWluL3JlbGVhc2VzL2NoYXRhcHAtMS4wLjAuYXBrIiwKICAgICJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYmluOTk5dG9vbC90di1kYXRhL21haW4vcmVsZWFzZXMvY2hhdGFwcC0xLjAuMC5hcGsiCiAgXSwKICAiYXBrU2l6ZSI6IDc5MjcyOSwKICAiYXBrU2hhMjU2IjogImZhZjk5NDlmODkzNmFiYmJiYjM1YWJhM2ViZjJlOGJlNGJkYjU0NmI2ODMyN2RiNWQ2YWRhMTY3NTUwYzVjYzgiLAogICJub3RlcyI6ICLkv67lpI3lt7Lnn6Xpl67popjjgIIiCn0K
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.0.apk",
+  "apkMirrors": [
+    "https://gcore.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.0.apk",
+    "https://testingcf.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.0.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.0.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.0.apk",
+    "https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.0.apk"
+  ],
+  "apkSize": 792729,
+  "apkSha256": "faf9949f8936abbbbb35aba3ebf2e8be4bdb546b68327db5d6ada167550c5cc8",
+  "notes": "修复已知问题。"
+}
