@@ -1,12 +1,12 @@
 {
   "app": "guanlitai",
-  "versionCode": 24,
-  "versionName": "1.1.21",
-  "apkUrl": "https://gh-proxy.com/https://github.com/bin999tool/tv-data/releases/download/admin-1.1.21/app-guan-li-tai-1.1.21.apk",
+  "versionCode": 25,
+  "versionName": "1.1.22",
+  "apkUrl": "https://gh-proxy.com/https://github.com/bin999tool/tv-data/releases/download/admin-1.1.22/app-guan-li-tai-1.1.22.apk",
   "apkMirrors": [
-    "https://github.com/bin999tool/tv-data/releases/download/admin-1.1.21/app-guan-li-tai-1.1.21.apk"
+    "https://github.com/bin999tool/tv-data/releases/download/admin-1.1.22/app-guan-li-tai-1.1.22.apk"
   ],
-  "apkSize": 48608097,
-  "apkSha256": "6bd401254a7227f08ba296da7bafa044a5916d4f221376a430b4edcd52a6221b",
+  "apkSize": 48620385,
+  "apkSha256": "55ce0be78f7a0c28ae6775bc957db74a61d9c6670566688d908555f3aea67133",
   "notes": "修复已知问题。"
 }
