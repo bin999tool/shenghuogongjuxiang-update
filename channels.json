@@ -1,9 +1,9 @@
 {
-  "version": 8,
-  "updatedAt": "2026-12-07",
+  "version": 9,
+  "updatedAt": "2026-12-08",
   "splash": {
     "enabled": true,
-    "imageUrl": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/tv-splash/splash-lake.jpg",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/assets/tv-splash/splash-city.jpg",
     "durationSec": 3
   },
   "epgUrls": [
