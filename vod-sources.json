@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "updatedAt": "2026-12-07",
   "sources": [
     {
@@ -25,6 +25,22 @@
       "url": "https://caiji.maotaizy.cc/api.php/provide/vod",
       "enabled": true,
       "sort": 30
+    },
+    {
+      "id": "vod-mxd2lopr",
+      "name": "无尽影视",
+      "type": "cms-json",
+      "url": "https://api.wujinapi.com/api.php/provide/vod",
+      "enabled": true,
+      "sort": 40
+    },
+    {
+      "id": "vod-mxd2lops",
+      "name": "爱奇艺资源",
+      "type": "cms-json",
+      "url": "https://iqiyizyapi.com/api.php/provide/vod",
+      "enabled": true,
+      "sort": 50
     }
   ]
 }
