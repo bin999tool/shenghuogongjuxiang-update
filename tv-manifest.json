@@ -2,11 +2,14 @@
   "app": "tvlive",
   "versionCode": 14,
   "versionName": "1.1.10",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/tvlive-1.1.10.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/releases/tvlive-1.1.10.apk",
   "apkMirrors": [
+    "https://gcore.jsdelivr.net/gh/bin999tool/tv-data@main/releases/tvlive-1.1.10.apk",
+    "https://testingcf.jsdelivr.net/gh/bin999tool/tv-data@main/releases/tvlive-1.1.10.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/tvlive-1.1.10.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/tvlive-1.1.10.apk",
     "https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/tvlive-1.1.10.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/shenghuogongjuxiang-update/main/releases/tvlive-1.1.10.apk",
-    "https://raw.githubusercontent.com/bin999tool/shenghuogongjuxiang-update/main/releases/tvlive-1.1.10.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/shenghuogongjuxiang-update/main/releases/tvlive-1.1.10.apk"
   ],
   "apkSize": 6397445,
   "apkSha256": "9868dfa20b7dde4f13eaeaf70c8b485cabe0b52cd47154fefe4c95885d8747e8",
