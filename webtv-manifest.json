@@ -1,15 +1,15 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/releases/webtv-1.0.0.apk",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/releases/webtv-1.0.1.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/bin999tool/tv-data@main/releases/webtv-1.0.0.apk",
-    "https://testingcf.jsdelivr.net/gh/bin999tool/tv-data@main/releases/webtv-1.0.0.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/webtv-1.0.0.apk",
-    "https://ghfast.top/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/webtv-1.0.0.apk",
-    "https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/webtv-1.0.0.apk"
+    "https://gcore.jsdelivr.net/gh/bin999tool/tv-data@main/releases/webtv-1.0.1.apk",
+    "https://testingcf.jsdelivr.net/gh/bin999tool/tv-data@main/releases/webtv-1.0.1.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/webtv-1.0.1.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/webtv-1.0.1.apk",
+    "https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/webtv-1.0.1.apk"
   ],
-  "apkSize": 788511,
-  "apkSha256": "a06284670b4af85a4dab00cdb1d6d94e7baa2994d666315b9faf7e3cb0015ac3",
+  "apkSize": 811949,
+  "apkSha256": "7c18f43a8cdaedc4103be590e524ccb64d315a0f6bb42a138832225b84c42122",
   "notes": "修复已知问题。"
 }
