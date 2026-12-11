@@ -11,10 +11,10 @@
   "notes": "修复已知问题。",
   "updatedAt": "2026-12-05",
   "data": {
-    "dataUpdatedAt": "2026-12-05T08:32:35+08:00",
+    "dataUpdatedAt": "2026-12-11T08:28:32+08:00",
     "oil": {
-      "roundDate": "2026-11-27",
-      "nextAdjust": "2026-12-11T00:00:00+08:00",
+      "roundDate": "2026-12-11",
+      "nextAdjust": "2026-12-25T00:00:00+08:00",
       "zones": {
         "上海": [
           7.44,
@@ -235,44 +235,44 @@
       },
       "changes": {
         "上海": [
-          -0.33,
-          -0.35,
-          -0.38,
-          -0.36
+          0,
+          0,
+          0,
+          0
         ]
       }
     },
     "metals": {
-      "asOf": "2026-12-05",
+      "asOf": "2026-12-11",
       "gold": {
-        "price": 806.32,
-        "changePct": 3.05,
+        "price": 798,
+        "changePct": -1.6,
         "source": "上海黄金交易所",
-        "quoteTime": "2026-12-05 02:30"
+        "quoteTime": "2026-12-11 01:29"
       },
       "silver": {
-        "price": 10920,
-        "changePct": 0.86,
+        "price": 10487,
+        "changePct": -4.18,
         "source": "沪银主连",
-        "quoteTime": "2026-12-05 02:30"
+        "quoteTime": "2026-12-11 02:30"
       },
       "copper": {
-        "price": 94200,
-        "changePct": 1.17,
+        "price": 92710,
+        "changePct": -1.05,
         "source": "沪铜主连",
-        "quoteTime": "2026-12-05 01:00"
+        "quoteTime": "2026-12-11 01:00"
       },
       "ironOre": {
-        "price": 654.5,
-        "changePct": -0.23,
+        "price": 640,
+        "changePct": -0.85,
         "source": "铁矿石主连",
-        "quoteTime": "2026-12-04 23:00"
+        "quoteTime": "2026-12-10 23:00"
       },
       "rebar": {
-        "price": 3042,
-        "changePct": -0.56,
+        "price": 2985,
+        "changePct": -0.83,
         "source": "螺纹钢主连",
-        "quoteTime": "2026-12-04 23:00"
+        "quoteTime": "2026-12-10 23:00"
       }
     }
   },
