@@ -1,15 +1,15 @@
 {
-  "versionCode": 39,
-  "versionName": "1.0.38",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.38.apk",
+  "versionCode": 40,
+  "versionName": "1.0.39",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.39.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.38.apk",
-    "https://testingcf.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.38.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.38.apk",
-    "https://ghfast.top/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.38.apk",
-    "https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.38.apk"
+    "https://gcore.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.39.apk",
+    "https://testingcf.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.39.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.39.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.39.apk",
+    "https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.39.apk"
   ],
-  "apkSize": 1327649,
-  "apkSha256": "fbe5a8852173cb76576ee8c32220c856dd96d740ed0c5430e38f62d0aca80674",
+  "apkSize": 1327553,
+  "apkSha256": "a5852d8628847b05efa40deab638cde61e00c88eb21609f25f0aa1fec6cd0399",
   "notes": "修复已知问题。"
 }
