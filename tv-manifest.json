@@ -1,16 +1,16 @@
 {
   "app": "tvlive",
-  "versionCode": 17,
-  "versionName": "1.1.13",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/releases/tvlive-1.1.13.apk",
+  "versionCode": 18,
+  "versionName": "1.1.14",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/releases/tvlive-1.1.14.apk",
   "apkMirrors": [
-    "https://gcore.jsdelivr.net/gh/bin999tool/tv-data@main/releases/tvlive-1.1.13.apk",
-    "https://testingcf.jsdelivr.net/gh/bin999tool/tv-data@main/releases/tvlive-1.1.13.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/tvlive-1.1.13.apk",
-    "https://ghfast.top/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/tvlive-1.1.13.apk",
-    "https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/tvlive-1.1.13.apk"
+    "https://gcore.jsdelivr.net/gh/bin999tool/tv-data@main/releases/tvlive-1.1.14.apk",
+    "https://testingcf.jsdelivr.net/gh/bin999tool/tv-data@main/releases/tvlive-1.1.14.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/tvlive-1.1.14.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/tvlive-1.1.14.apk",
+    "https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/tvlive-1.1.14.apk"
   ],
-  "apkSize": 6476401,
-  "apkSha256": "f029a0702cb382cf273df24fd1a2f2ca4570578013b8c3a117a6075113b601e8",
+  "apkSize": 6570256,
+  "apkSha256": "7a7d923b4b15e3552c9ccc8d587442bc27070487fdabcb493d79d7c197860122",
   "notes": "修复已知问题。"
 }
